@@ -1,0 +1,97 @@
+y2203:
+  - metadata: {}
+    name: CLIENTE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: POSNR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LAND1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: VKORG
+    nullable: true
+    type: string
+  - metadata: {}
+    name: VKBUR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BZIRK
+    nullable: true
+    type: string
+  - metadata: {}
+    name: IDPROCESO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DESDE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: HASTA
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TIPOPTOMOCION
+    nullable: true
+    type: string
+  - metadata: {}
+    name: GRUPO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ARTICULOBONI
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CAJASMINIMO
+    nullable: true
+    type: 'decimal(17,2)'
+  - metadata: {}
+    name: UNIDADESMINIMO
+    nullable: true
+    type: 'decimal(10,0)'
+  - metadata: {}
+    name: CAJASMAXIMO
+    nullable: true
+    type: 'decimal(17,2)'
+  - metadata: {}
+    name: UNIDADESMAXIMO
+    nullable: true
+    type: 'decimal(10,0)'
+  - metadata: {}
+    name: PORCENTAJE
+    nullable: true
+    type: 'decimal(38,18)'
+  - metadata: {}
+    name: CAJASBONI
+    nullable: true
+    type: 'decimal(10,0)'
+  - metadata: {}
+    name: UNIDADESBONI
+    nullable: true
+    type: 'decimal(10,0)'
+  - metadata: {}
+    name: CANAL
+    nullable: true
+    type: string
+  - metadata: {}
+    name: MC1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: YALO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PAIS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FECHADATA
+    nullable: true
+    type: string

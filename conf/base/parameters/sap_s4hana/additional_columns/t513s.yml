@@ -1,0 +1,9 @@
+t513s:
+  - name: ENDDA
+    type: string
+    expr: >-
+      date_format(to_timestamp(ENDDA), 'yyyyMMdd')
+  - name: BEGDA
+    type: string
+    expr: >-
+      date_format(to_timestamp(BEGDA), 'yyyyMMdd')

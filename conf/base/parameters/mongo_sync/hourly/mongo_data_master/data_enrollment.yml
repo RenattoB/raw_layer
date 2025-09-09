@@ -1,0 +1,21 @@
+# ──────────────────────────────────────────────────────────────
+#  data_enrollment  ·  mongo_data_master  ·  sync HOURLY
+# ──────────────────────────────────────────────────────────────
+db         : mongo_data_master        # conf.mongo_dm.db
+collection : data_enrollment
+
+enabled    : true
+frequency  : hourly
+
+schema_group : data_master                  # carpeta de schemas
+schema_name  : data_enrollment
+
+datalake_table : mongo_sync_${env}.mongo_data_master.data_enrollment
+
+partition_cols : []                   # sin partición
+
+write_options:
+  mode           : overwrite
+  overwriteSchema: true
+
+retention_days : 7

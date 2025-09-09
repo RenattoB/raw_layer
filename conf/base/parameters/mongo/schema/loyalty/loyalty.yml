@@ -1,0 +1,981 @@
+loyalty_points:
+  - metadata: {}
+    name: _class
+    nullable: true
+    type: string
+  - metadata: {}
+    name: _id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: challenge
+    nullable: true
+    type:
+      fields:
+      - metadata: {}
+        name: id
+        nullable: true
+        type: string
+      - metadata: {}
+        name: title
+        nullable: true
+        type: string
+      - metadata: {}
+        name: description
+        nullable: true
+        type: string
+      - metadata: {}
+        name: type
+        nullable: true
+        type: string
+      type: struct
+  - metadata: {}
+    name: channel
+    nullable: true
+    type: string
+  - metadata: {}
+    name: client_id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: country
+    nullable: true
+    type: string
+  - metadata: {}
+    name: created_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: date_redeem
+    nullable: true
+    type: string
+  - metadata: {}
+    name: doc_type
+    nullable: true
+    type: string
+  - metadata: {}
+    name: expiration_date
+    nullable: true
+    type: string
+  - metadata: {}
+    name: invoice
+    nullable: true
+    type: string
+  - metadata: {}
+    name: items
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        fields:
+        - metadata: {}
+          name: material
+          nullable: true
+          type: string
+        - metadata: {}
+          name: quantity
+          nullable: true
+          type: long
+        - metadata: {}
+          name: salesUnit
+          nullable: true
+          type: string
+        type: struct
+      type: array
+  - metadata: {}
+    name: message_unique_id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: purchase_date
+    nullable: true
+    type: string
+  - metadata: {}
+    name: purchase_points
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: remaining_points
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: route_id
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: sales_document
+    nullable: true
+    type: string
+  - metadata: {}
+    name: status
+    nullable: true
+    type: string
+  - metadata: {}
+    name: transaction_points
+    nullable: true
+    type: string
+  - metadata: {}
+    name: updated_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: user_created
+    nullable: true
+    type: string
+  - metadata: {}
+    name: voucher_id
+    nullable: true
+    type: string
+  - metadata: { }
+    name: valid_from
+    nullable: true
+    type: string
+
+loyalty_members:
+- metadata: {}
+  name: _id
+  nullable: true
+  type: string
+- metadata: {}
+  name: client_id
+  nullable: true
+  type: string
+- metadata: {}
+  name: country
+  nullable: true
+  type: string
+- metadata: {}
+  name: is_actived
+  nullable: true
+  type: boolean
+- metadata: {}
+  name: multiplier
+  nullable: true
+  type: double
+- metadata: {}
+  name: end_date_multiplier
+  nullable: true
+  type: string
+- metadata: {}
+  name: created_at
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: upload_date
+  nullable: true
+  type: string
+- metadata: {}
+  name: updated_at
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: accumulation_orders
+  nullable: true
+  type: boolean
+- metadata: {}
+  name: redeem_orders
+  nullable: true
+  type: boolean
+
+loyalty_bonus_client:
+- metadata: {}
+  name: _id
+  nullable: true
+  type: string
+- metadata: {}
+  name: bono_id_uniq
+  nullable: true
+  type: string
+- metadata: {}
+  name: client_id
+  nullable: true
+  type: string
+- metadata: {}
+  name: country
+  nullable: true
+  type: string
+- metadata: {}
+  name: created_at
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: date_bono
+  nullable: true
+  type: string
+- metadata: {}
+  name: error
+  nullable: true
+  type:
+    fields:
+    - metadata: {}
+      name: message
+      nullable: true
+      type: string
+    - metadata: {}
+      name: source
+      nullable: true
+      type: string
+    type: struct
+- metadata: {}
+  name: redeem_points
+  nullable: true
+  type: integer
+- metadata: {}
+  name: status
+  nullable: true
+  type: string
+- metadata: {}
+  name: updated_at
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: bonus_country_id
+  nullable: true
+  type: string
+- metadata: {}
+  name: bonus_value
+  nullable: true
+  type: double
+- metadata: {}
+  name: sales_documents
+  nullable: true
+  type:
+    containsNull: true
+    elementType: string
+    type: array
+- metadata: {}
+  name: discount_percentage
+  nullable: true
+  type: double
+- metadata: {}
+  name: bonus_type
+  nullable: true
+  type: string
+
+loyalty_bonus_rules:
+- metadata: {}
+  name: _id
+  nullable: true
+  type: string
+- metadata: {}
+  name: active
+  nullable: true
+  type: boolean
+- metadata: {}
+  name: bonus_value
+  nullable: true
+  type: integer
+- metadata: {}
+  name: country
+  nullable: true
+  type: string
+- metadata: {}
+  name: created_at
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: currency
+  nullable: true
+  type: string
+- metadata: {}
+  name: priority
+  nullable: true
+  type: integer
+- metadata: {}
+  name: updated_at
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: bonus_type
+  nullable: true
+  type: string
+
+loyalty_points_redeem:
+- metadata: {}
+  name: _id
+  nullable: true
+  type: string
+- metadata: {}
+  name: _class
+  nullable: true
+  type: string
+- metadata: {}
+  name: channel
+  nullable: true
+  type: string
+- metadata: {}
+  name: client_id
+  nullable: true
+  type: string
+- metadata: {}
+  name: country
+  nullable: true
+  type: string
+- metadata: {}
+  name: created_at
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: date_redeem
+  nullable: true
+  type: string
+- metadata: {}
+  name: invoice
+  nullable: true
+  type: string
+- metadata: {}
+  name: items
+  nullable: true
+  type:
+    containsNull: true
+    elementType:
+      fields:
+      - metadata: {}
+        name: material
+        nullable: true
+        type: string
+      - metadata: {}
+        name: quantity
+        nullable: true
+        type: integer
+      - metadata: {}
+        name: salesUnit
+        nullable: true
+        type: string
+      type: struct
+    type: array
+- metadata: {}
+  name: message_unique_id
+  nullable: true
+  type: string
+- metadata: {}
+  name: redeem_points
+  nullable: true
+  type: integer
+- metadata: {}
+  name: sales_document
+  nullable: true
+  type: string
+- metadata: {}
+  name: sales_document_bonification
+  nullable: true
+  type: string
+- metadata: {}
+  name: status
+  nullable: true
+  type: string
+- metadata: {}
+  name: updated_at
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: provider
+  nullable: true
+  type: string
+- metadata: {}
+  name: markup_percentage
+  nullable: true
+  type: float
+- metadata: {}
+  name: value_money
+  nullable: true
+  type: float
+- metadata: {}
+  name: category_id
+  nullable: true
+  type: string
+- metadata: {}
+  name: category_name
+  nullable: true
+  type: string
+- metadata: {}
+  name: redeemed_voucher
+  nullable: true
+  type:
+    fields:
+    - metadata: {}
+      name: short_url
+      nullable: true
+      type: string
+    - metadata: {}
+      name: partner_id
+      nullable: true
+      type: string
+    - metadata: {}
+      name: partner_name
+      nullable: true
+      type: string
+    - metadata: {}
+      name: voucher_name
+      nullable: true
+      type: string
+    - metadata: {}
+      name: voucher_id
+      nullable: true
+      type: integer
+    - metadata: {}
+      name: expiration_date
+      nullable: true
+      type: string
+    type: struct
+
+pre_order_history:
+  - metadata: {}
+    name: _id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: _class
+    nullable: true
+    type: string
+  - metadata: {}
+    name: bonification
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        type: struct
+        fields:
+        - metadata: {}
+          name: discount
+          nullable: true
+          type: integer
+        - metadata: {}
+          name: material
+          nullable: true
+          type: string
+        - metadata: {}
+          name: material_name
+          nullable: true
+          type: string
+        - metadata: {}
+          name: price
+          nullable: true
+          type: integer
+        - metadata: {}
+          name: quantity
+          nullable: true
+          type: integer
+        - metadata: {}
+          name: sales_unit
+          nullable: true
+          type: string
+        - metadata: {}
+          name: tax
+          nullable: true
+          type: integer
+      type: array
+  - metadata: {}
+    name: cell_phone
+    nullable: true
+    type: string
+  - metadata: {}
+    name: channel
+    nullable: true
+    type: string
+  - metadata: {}
+    name: client_id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: conditionsIn
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        type: struct
+        fields:
+        - metadata: {}
+          name: exclusiveDiscount
+          nullable: true
+          type: integer
+        - metadata: {}
+          name: manualDiscountCode
+          nullable: true
+          type: string
+        - metadata: {}
+          name: skuPosition
+          nullable: true
+          type: integer
+        - metadata: {}
+          name: bonusRedeem
+          nullable: true
+          type:
+            containsNull: true
+            elementType:
+              type: struct
+              fields:
+              - metadata: {}
+                name: bono_id_uniq
+                nullable: true
+                type: string
+            type: array
+      type: array
+  - metadata: {}
+    name: country
+    nullable: true
+    type: string
+  - metadata: {}
+    name: created_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: currency
+    nullable: true
+    type: string
+  - metadata: {}
+    name: delivery_date
+    nullable: true
+    type: string
+  - metadata: {}
+    name: doc_type
+    nullable: true
+    type: string
+  - metadata: {}
+    name: invoice
+    nullable: true
+    type: string
+  - metadata: {}
+    name: items
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        type: struct
+        fields:
+        - metadata: {}
+          name: discount
+          nullable: true
+          type: integer
+        - metadata: {}
+          name: material
+          nullable: true
+          type: string
+        - metadata: {}
+          name: material_name
+          nullable: true
+          type: string
+        - metadata: {}
+          name: price
+          nullable: true
+          type: double
+        - metadata: {}
+          name: quantity
+          nullable: true
+          type: integer
+        - metadata: {}
+          name: sales_unit
+          nullable: true
+          type: string
+        - metadata: {}
+          name: suggestedOrder
+          nullable: true
+          type: boolean
+        - metadata: {}
+          name: suggestedOrderOrigen
+          nullable: true
+          type: string
+        - metadata: {}
+          name: supply_center
+          nullable: true
+          type: string
+        - metadata: {}
+          name: tax
+          nullable: true
+          type: double
+      type: array
+  - metadata: {}
+    name: refused_items
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        type: struct
+        fields:
+        - metadata: {}
+          name: discount
+          nullable: true
+          type: integer
+        - metadata: {}
+          name: material
+          nullable: true
+          type: string
+        - metadata: {}
+          name: material_name
+          nullable: true
+          type: string
+        - metadata: {}
+          name: price
+          nullable: true
+          type: double
+        - metadata: {}
+          name: quantity
+          nullable: true
+          type: integer
+        - metadata: {}
+          name: sales_unit
+          nullable: true
+          type: string
+        - metadata: {}
+          name: suggestedOrder
+          nullable: true
+          type: boolean
+        - metadata: {}
+          name: suggestedOrderOrigen
+          nullable: true
+          type: string
+        - metadata: {}
+          name: supply_center
+          nullable: true
+          type: string
+        - metadata: {}
+          name: tax
+          nullable: true
+          type: double
+      type: array
+  - metadata: {}
+    name: message_unique_id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: name
+    nullable: true
+    type: string
+  - metadata: {}
+    name: name2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: payment_condition
+    nullable: true
+    type: string
+  - metadata: {}
+    name: payment_method
+    nullable: true
+    type: string
+  - metadata: {}
+    name: phone_number
+    nullable: true
+    type: string
+  - metadata: {}
+    name: purchase_date
+    nullable: true
+    type: string
+  - metadata: {}
+    name: rejected_reason
+    nullable: true
+    type: string
+  - metadata: {}
+    name: route_id
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: sales_document
+    nullable: true
+    type: string
+  - metadata: {}
+    name: sales_office
+    nullable: true
+    type: string
+  - metadata: {}
+    name: sales_org
+    nullable: true
+    type: string
+  - metadata: {}
+    name: status_date
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: status_order
+    nullable: true
+    type: string
+  - metadata: {}
+    name: total_discount
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: total_price
+    nullable: true
+    type: double
+  - metadata: {}
+    name: total_tax
+    nullable: true
+    type: double
+  - metadata: {}
+    name: transaction_id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: updated_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: loyalty_provider
+    nullable: true
+    type: string
+  - metadata: {}
+    name: loyalty_bonus
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        type: struct
+        fields:
+        - metadata: {}
+          name: bono_id_uniq
+          nullable: true
+          type: string
+        - metadata: {}
+          name: bonus_value
+          nullable: true
+          type: double
+        - metadata: {}
+          name: redeem_points
+          nullable: true
+          type: integer
+        - metadata: {}
+          name: date_bono
+          nullable: true
+          type: string
+        - metadata: {}
+          name: status
+          nullable: true
+          type: string
+      type: array
+
+challenges:
+  - metadata: {}
+    name: _id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: attachment_file_url
+    nullable: true
+    type: string
+  - metadata: {}
+    name: challenge_id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: challenge_type
+    nullable: true
+    type: string
+  - metadata: {}
+    name: client_id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: country
+    nullable: true
+    type: string
+  - metadata: {}
+    name: created_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: description
+    nullable: true
+    type: string
+  - metadata: {}
+    name: expiration_date
+    nullable: true
+    type: string
+  - metadata: {}
+    name: priority
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: reward
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: skus
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        fields:
+          - metadata: {}
+            name: sku
+            nullable: true
+            type: string
+          - metadata: {}
+            name: status
+            nullable: true
+            type: string
+          - metadata: {}
+            name: title
+            nullable: true
+            type: string
+          - metadata: {}
+            name: goal_boxes
+            nullable: true
+            type: float
+          - metadata: {}
+            name: purchase_boxes
+            nullable: true
+            type: float
+        type: struct
+      type: array
+  - metadata: {}
+    name: billing_levels
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        fields:
+          - metadata: {}
+            name: from
+            nullable: true
+            type: float
+          - metadata: {}
+            name: to
+            nullable: true
+            type: float
+          - metadata: {}
+            name: payback
+            nullable: true
+            type: float
+          - metadata: {}
+            name: max_points
+            nullable: true
+            type: integer
+        type: struct
+      type: array
+  - metadata: {}
+    name: progress_billing
+    nullable: true
+    type: double
+  - metadata: {}
+    name: progress_points
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: goal_boxes
+    nullable: true
+    type: double
+  - metadata: {}
+    name: purchase_boxes
+    nullable: true
+    type: double
+  - metadata: {}
+    name: start_date
+    nullable: true
+    type: string
+  - metadata: {}
+    name: status
+    nullable: true
+    type: string
+  - metadata: {}
+    name: title
+    nullable: true
+    type: string
+  - metadata: {}
+    name: updated_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: oficina_de_ventas_id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: segment_type
+    nullable: true
+    type: string
+  - metadata: {}
+    name: status_date
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: number_times_available
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: current_number_times
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: redeemed_sales_documents
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        fields:
+          - metadata: {}
+            name: sales_document
+            nullable: true
+            type: string
+          - metadata: {}
+            name: redeem_at
+            nullable: true
+            type: timestamp
+          - metadata: {}
+            name: invoices
+            nullable: true
+            type:
+              containsNull: true
+              elementType: string
+              type: array
+        type: struct
+      type: array
+
+log_order_status_transaction:
+  - metadata: {}
+    name: sales_document
+    nullable: false
+    type: string
+  - metadata: {}
+    name: client_id
+    nullable: false
+    type: string
+  - metadata: {}
+    name: country
+    nullable: false
+    type: string
+  - metadata: {}
+    name: created_at
+    nullable: false
+    type: timestamp
+  - metadata: {}
+    name: invoices
+    nullable: false
+    type:
+      containsNull: true
+      elementType: string
+      type: array
+  - metadata: {}
+    name: invoices_reject
+    nullable: false
+    type:
+      containsNull: true
+      elementType: string
+      type: array
+  - metadata: {}
+    name: accepted_items
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        fields:
+          - metadata: {}
+            name: invoice
+            nullable: true
+            type: string
+          - metadata: {}
+            name: material_id
+            nullable: true
+            type: string
+          - metadata: {}
+            name: price
+            nullable: true
+            type: float
+          - metadata: {}
+            name: quantity
+            nullable: true
+            type: integer
+          - metadata: {}
+            name: sales_unit
+            nullable: true
+            type: string
+        type: struct
+      type: array

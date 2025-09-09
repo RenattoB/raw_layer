@@ -1,0 +1,25 @@
+# ─────────────────────────────────────────────────────────
+#  item_group_config  ·  mongo_data_integration  ·  sync Daily
+# ─────────────────────────────────────────────────────────
+db         : mongo_data_integration
+collection : item_group_config
+
+enabled    : true
+frequency  : daily          # («hourly» | «daily»)
+
+# ── esquema (en conf.base.parameters.mongo.schema) ───────
+schema_group : data_integration
+schema_name  : item_group_config
+
+# ── tabla Delta destino ──────────────────────────────────
+datalake_table : mongo_sync_${env}.mongo_data_integration.item_group_config
+
+# ── particionado (none) ─────────────────────────────────
+partition_cols : []          # sin partición
+
+# ── opciones de escritura ───────────────────────────────
+write_options:
+  mode           : overwrite
+  overwriteSchema: true
+
+retention_days : 7

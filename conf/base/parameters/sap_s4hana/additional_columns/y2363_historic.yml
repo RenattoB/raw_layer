@@ -1,0 +1,4 @@
+y2363_historic:
+  - name: ABRVW
+    type: string
+    expr: coalesce(ABRVW, '')

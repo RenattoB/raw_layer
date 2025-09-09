@@ -1,0 +1,66 @@
+y2362:
+  countries:
+    core:
+      sources:
+        sap_ecc:
+          enabled: true
+        sap_s4hana:
+          enabled: true
+    gt:
+      sources:
+        sap_ecc:
+          enabled: true
+        sap_s4hana:
+          enabled: false
+    ec:
+      sources:
+        sap_ecc:
+          enabled: true
+        sap_s4hana:
+          enabled: false
+    sv:
+      sources:
+        sap_ecc:
+          enabled: false
+        sap_s4hana:
+          enabled: true
+    hn:
+      sources:
+        sap_ecc:
+          enabled: false
+        sap_s4hana:
+          enabled: true
+    pe:
+      sources:
+        sap_ecc:
+          enabled: false
+        sap_s4hana:
+          enabled: true
+    pr:
+      sources:
+        sap_ecc:
+          enabled: false
+        sap_s4hana:
+          enabled: true
+    jm:
+      sources:
+        sap_ecc:
+          enabled: true
+        sap_s4hana:
+          enabled: false
+    ni:
+      sources:
+        sap_ecc:
+          enabled: false
+        sap_s4hana:
+          enabled: true
+  databricks_job: 
+    sources:
+      sap_ecc: ETL_BRONZE_PROMOTION_SAP_ECC
+      sap_s4hana: ETL_BRONZE_PROMOTION_SAP_S4HANA
+    layers:
+      sap_integration: ETL_BRONZE_INTEGRATION_DIGITAL_PRODUCTS
+  hooks:
+    countries.tag_by_land:
+      params:
+        col: LAND1

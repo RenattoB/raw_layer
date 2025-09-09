@@ -1,0 +1,29 @@
+znmvar_scala_var:
+  cols:
+    - name: AGENCIA
+      rename: oficina_de_ventas_id
+      type: string
+    - name: TIPO_RUTA
+      rename: segmento_supervisor_cd
+      type: string
+    - name: FUNCION
+      rename: funcion_empleado_cd
+      type: string
+    - name: POR_VARIABLE
+      type: double
+    - name: POR_TU
+      type: double
+    - name: POR_RECLAPP
+      type: double
+    - name: POR_DOMINIO
+      type: double
+    - name: POR_GPS
+      type: double
+    - name: POR_LEF
+      type: double
+    - name: EMPRESA
+      type: string
+    - name: SOURCE
+      type: string
+    - name: fuente_cd
+      type: string

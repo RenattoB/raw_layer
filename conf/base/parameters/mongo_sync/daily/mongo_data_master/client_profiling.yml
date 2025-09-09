@@ -1,0 +1,24 @@
+# ──────────────────────────────────────────────────────────────
+#  client_profiling  ·  mongo_data_master  ·  sync DAILY
+# ──────────────────────────────────────────────────────────────
+db         : mongo_data_master        # conf.mongo_dm.db
+collection : client_profiling
+
+enabled    : true
+frequency  : daily
+
+schema_group : data_master                  # carpeta de schemas
+schema_name  : client_profiling
+
+datalake_table : mongo_sync_${env}.mongo_data_master.client_profiling
+
+partition_cols : [country]                  
+
+write_options:
+  mode              : overwrite
+  overwriteSchema   : true
+  mergeSchema       : true
+  partitionOverwriteMode: dynamic
+
+
+retention_days : 7

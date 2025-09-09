@@ -1,0 +1,18 @@
+db         : mongo_loyalty
+collection : loyalty_bonus_client
+
+enabled    : true
+frequency  : hourly
+
+schema_group : loyalty
+schema_name  : loyalty_bonus_client
+
+datalake_table : mongo_sync_${env}.mongo_loyalty.loyalty_bonus_client
+
+partition_cols : []          # sin partición
+
+write_options:
+  mode           : overwrite
+  overwriteSchema: true
+
+retention_days : 7

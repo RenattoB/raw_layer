@@ -1,0 +1,21 @@
+# ──────────────────────────────────────────────────────────────
+#  data_enrollment  ·  mongo_data_master  ·  sync HOURLY
+# ──────────────────────────────────────────────────────────────
+db         : mongo_data_master        # conf.mongo_dm.db
+collection : contact_phones
+
+enabled    : true
+frequency  : hourly
+
+schema_group : data_master                  # carpeta de schemas
+schema_name  : contact_phones
+
+datalake_table : mongo_sync_${env}.mongo_data_master.contact_phones
+
+partition_cols : []                   # sin partición
+
+write_options:
+  mode           : overwrite
+  overwriteSchema: true
+
+retention_days : 7

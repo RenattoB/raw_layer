@@ -1,0 +1,40 @@
+dsd_vc_vph:
+  - name: RULEID
+    type: string
+    expr: coalesce(RULEID, '')
+  - name: MONDAY
+    type: string
+    expr: coalesce(MONDAY, '')
+  - name: TUESDAY
+    type: string
+    expr: coalesce(TUESDAY, '')
+  - name: WEDNESDAY
+    type: string
+    expr: coalesce(WEDNESDAY, '')
+  - name: THURSDAY
+    type: string
+    expr: coalesce(THURSDAY, '')
+  - name: FRIDAY
+    type: string
+    expr: coalesce(FRIDAY, '')
+  - name: SATURDAY
+    type: string
+    expr: coalesce(SATURDAY, '')
+  - name: SUNDAY
+    type: string
+    expr: coalesce(SUNDAY, '')
+  - name: TRUCK
+    type: string
+    expr: coalesce(TRUCK, '')
+  - name: TRAIL
+    type: string
+    expr: coalesce(TRAIL, '')
+  - name: SPOINT
+    type: string
+    expr: coalesce(SPOINT, '')
+  - name: EPOINT
+    type: string
+    expr: coalesce(EPOINT, '')
+  - name: DRIVER2
+    type: string
+    expr: coalesce(DRIVER2, '')

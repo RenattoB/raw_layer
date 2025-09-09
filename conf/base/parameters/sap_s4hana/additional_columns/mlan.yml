@@ -1,0 +1,28 @@
+mlan:
+  - name: TAXM2
+    type: string
+    expr: coalesce(TAXM2, '')
+  - name: TAXM3
+    type: string
+    expr: coalesce(TAXM3, '')
+  - name: TAXM4
+    type: string
+    expr: coalesce(TAXM4, '')
+  - name: TAXM5
+    type: string
+    expr: coalesce(TAXM5, '')
+  - name: TAXM6
+    type: string
+    expr: coalesce(TAXM6, '')
+  - name: TAXM7
+    type: string
+    expr: coalesce(TAXM7, '')
+  - name: TAXM8
+    type: string
+    expr: coalesce(TAXM8, '')
+  - name: TAXM9
+    type: string
+    expr: coalesce(TAXM9, '')
+  - name: TAXIM
+    type: string
+    expr: coalesce(TAXIM, '')

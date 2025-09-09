@@ -1,0 +1,460 @@
+kna1:
+  - name: KUNNR
+    type: string
+    expr: coalesce(KUNNR, '')
+  - name: LAND1
+    type: string
+    expr: coalesce(LAND1, '')
+  - name: NAME1
+    type: string
+    expr: coalesce(NAME1, '')
+  - name: NAME2
+    type: string
+    expr: coalesce(NAME2, '')
+  - name: ORT01
+    type: string
+    expr: coalesce(ORT01, '')
+  - name: PSTLZ
+    type: string
+    expr: coalesce(PSTLZ, '')
+  - name: REGIO
+    type: string
+    expr: coalesce(REGIO, '')
+  - name: SORTL
+    type: string
+    expr: coalesce(SORTL, '')
+  - name: STRAS
+    type: string
+    expr: coalesce(STRAS, '')
+  - name: TELF1
+    type: string
+    expr: coalesce(TELF1, '')
+  - name: TELFX
+    type: string
+    expr: coalesce(TELFX, '')
+  - name: XCPDK
+    type: string
+    expr: coalesce(XCPDK, '')
+  - name: ADRNR
+    type: string
+    expr: coalesce(ADRNR, '')
+  - name: MCOD1
+    type: string
+    expr: coalesce(MCOD1, '')
+  - name: MCOD2
+    type: string
+    expr: coalesce(MCOD2, '')
+  - name: MCOD3
+    type: string
+    expr: coalesce(MCOD3, '')
+  - name: ANRED
+    type: string
+    expr: coalesce(ANRED, '')
+  - name: AUFSD
+    type: string
+    expr: coalesce(AUFSD, '')
+  - name: BAHNE
+    type: string
+    expr: coalesce(BAHNE, '')
+  - name: BAHNS
+    type: string
+    expr: coalesce(BAHNS, '')
+  - name: BBBNR
+    type: string
+    expr: coalesce(BBBNR, '')
+  - name: BBSNR
+    type: string
+    expr: coalesce(BBSNR, '')
+  - name: BEGRU
+    type: string
+    expr: coalesce(BEGRU, '')
+  - name: BRSCH
+    type: string
+    expr: coalesce(BRSCH, '')
+  - name: BUBKZ
+    type: string
+    expr: coalesce(BUBKZ, '')
+  - name: DATLT
+    type: string
+    expr: coalesce(DATLT, '')
+  - name: ERDAT
+    type: string
+    expr: coalesce(ERDAT, '')
+  - name: ERNAM
+    type: string
+    expr: coalesce(ERNAM, '')
+  - name: EXABL
+    type: string
+    expr: coalesce(EXABL, '')
+  - name: FAKSD
+    type: string
+    expr: coalesce(FAKSD, '')
+  - name: FISKN
+    type: string
+    expr: coalesce(FISKN, '')
+  - name: KNAZK
+    type: string
+    expr: coalesce(KNAZK, '')
+  - name: KNRZA
+    type: string
+    expr: coalesce(KNRZA, '')
+  - name: KONZS
+    type: string
+    expr: coalesce(KONZS, '')
+  - name: KTOKD
+    type: string
+    expr: coalesce(KTOKD, '')
+  - name: KUKLA
+    type: string
+    expr: coalesce(KUKLA, '')
+  - name: LIFNR
+    type: string
+    expr: coalesce(LIFNR, '')
+  - name: LIFSD
+    type: string
+    expr: coalesce(LIFSD, '')
+  - name: LOCCO
+    type: string
+    expr: coalesce(LOCCO, '')
+  - name: LOEVM
+    type: string
+    expr: coalesce(LOEVM, '')
+  - name: NAME3
+    type: string
+    expr: coalesce(NAME3, '')
+  - name: NAME4
+    type: string
+    expr: coalesce(NAME4, '')
+  - name: NIELS
+    type: string
+    expr: coalesce(NIELS, '')
+  - name: ORT02
+    type: string
+    expr: coalesce(ORT02, '')
+  - name: PFACH
+    type: string
+    expr: coalesce(PFACH, '')
+  - name: PSTL2
+    type: string
+    expr: coalesce(PSTL2, '')
+  - name: COUNC
+    type: string
+    expr: coalesce(COUNC, '')
+  - name: CITYC
+    type: string
+    expr: coalesce(CITYC, '')
+  - name: RPMKR
+    type: string
+    expr: coalesce(RPMKR, '')
+  - name: SPERR
+    type: string
+    expr: coalesce(SPERR, '')
+  - name: SPRAS
+    type: string
+    expr: coalesce(SPRAS, '')
+  - name: STCD1
+    type: string
+    expr: coalesce(STCD1, '')
+  - name: STCD2
+    type: string
+    expr: coalesce(STCD2, '')
+  - name: STKZA
+    type: string
+    expr: coalesce(STKZA, '')
+  - name: STKZU
+    type: string
+    expr: coalesce(STKZU, '')
+  - name: TELBX
+    type: string
+    expr: coalesce(TELBX, '')
+  - name: TELF2
+    type: string
+    expr: coalesce(TELF2, '')
+  - name: TELTX
+    type: string
+    expr: coalesce(TELTX, '')
+  - name: TELX1
+    type: string
+    expr: coalesce(TELX1, '')
+  - name: LZONE
+    type: string
+    expr: coalesce(LZONE, '')
+  - name: XZEMP
+    type: string
+    expr: coalesce(XZEMP, '')
+  - name: VBUND
+    type: string
+    expr: coalesce(VBUND, '')
+  - name: STCEG
+    type: string
+    expr: coalesce(STCEG, '')
+  - name: DEAR1
+    type: string
+    expr: coalesce(DEAR1, '')
+  - name: DEAR2
+    type: string
+    expr: coalesce(DEAR2, '')
+  - name: DEAR3
+    type: string
+    expr: coalesce(DEAR3, '')
+  - name: DEAR4
+    type: string
+    expr: coalesce(DEAR4, '')
+  - name: DEAR5
+    type: string
+    expr: coalesce(DEAR5, '')
+  - name: GFORM
+    type: string
+    expr: coalesce(GFORM, '')
+  - name: BRAN1
+    type: string
+    expr: coalesce(BRAN1, '')
+  - name: BRAN2
+    type: string
+    expr: coalesce(BRAN2, '')
+  - name: BRAN3
+    type: string
+    expr: coalesce(BRAN3, '')
+  - name: BRAN4
+    type: string
+    expr: coalesce(BRAN4, '')
+  - name: BRAN5
+    type: string
+    expr: coalesce(BRAN5, '')
+  - name: EKONT
+    type: string
+    expr: coalesce(EKONT, '')
+  - name: UMSAT
+    type: 'decimal(38,18)'
+    expr: coalesce(UMSAT, '')
+  - name: UMJAH
+    type: string
+    expr: coalesce(UMJAH, '')
+  - name: UWAER
+    type: string
+    expr: coalesce(UWAER, '')
+  - name: JMZAH
+    type: string
+    expr: coalesce(JMZAH, '')
+  - name: JMJAH
+    type: string
+    expr: coalesce(JMJAH, '')
+  - name: KATR1
+    type: string
+    expr: coalesce(KATR1, '')
+  - name: KATR2
+    type: string
+    expr: coalesce(KATR2, '')
+  - name: KATR3
+    type: string
+    expr: coalesce(KATR3, '')
+  - name: KATR4
+    type: string
+    expr: coalesce(KATR4, '')
+  - name: KATR5
+    type: string
+    expr: coalesce(KATR5, '')
+  - name: KATR6
+    type: string
+    expr: coalesce(KATR6, '')
+  - name: KATR7
+    type: string
+    expr: coalesce(KATR7, '')
+  - name: KATR8
+    type: string
+    expr: coalesce(KATR8, '')
+  - name: KATR9
+    type: string
+    expr: coalesce(KATR9, '')
+  - name: KATR10
+    type: string
+    expr: coalesce(KATR10, '')
+  - name: STKZN
+    type: string
+    expr: coalesce(STKZN, '')
+  - name: UMSA1
+    type: 'decimal(38,18)'
+    expr: coalesce(UMSA1, '')
+  - name: TXJCD
+    type: string
+    expr: coalesce(TXJCD, '')
+  - name: PERIV
+    type: string
+    expr: coalesce(PERIV, '')
+  - name: ABRVW
+    type: string
+    expr: coalesce(ABRVW, '')
+  - name: INSPBYDEBI
+    type: string
+    expr: coalesce(INSPBYDEBI, '')
+  - name: INSPATDEBI
+    type: string
+    expr: coalesce(INSPATDEBI, '')
+  - name: KTOCD
+    type: string
+    expr: coalesce(KTOCD, '')
+  - name: PFORT
+    type: string
+    expr: coalesce(PFORT, '')
+  - name: WERKS
+    type: string
+    expr: coalesce(WERKS, '')
+  - name: DTAMS
+    type: string
+    expr: coalesce(DTAMS, '')
+  - name: DTAWS
+    type: string
+    expr: coalesce(DTAWS, '')
+  - name: DUEFL
+    type: string
+    expr: coalesce(DUEFL, '')
+  - name: HZUOR
+    type: string
+    expr: coalesce(HZUOR, '')
+  - name: SPERZ
+    type: string
+    expr: coalesce(SPERZ, '')
+  - name: ETIKG
+    type: string
+    expr: coalesce(ETIKG, '')
+  - name: CIVVE
+    type: string
+    expr: coalesce(CIVVE, '')
+  - name: MILVE
+    type: string
+    expr: coalesce(MILVE, '')
+  - name: KDKG1
+    type: string
+    expr: coalesce(KDKG1, '')
+  - name: KDKG2
+    type: string
+    expr: coalesce(KDKG2, '')
+  - name: KDKG3
+    type: string
+    expr: coalesce(KDKG3, '')
+  - name: KDKG4
+    type: string
+    expr: coalesce(KDKG4, '')
+  - name: KDKG5
+    type: string
+    expr: coalesce(KDKG5, '')
+  - name: XKNZA
+    type: string
+    expr: coalesce(XKNZA, '')
+  - name: FITYP
+    type: string
+    expr: coalesce(FITYP, '')
+  - name: STCDT
+    type: string
+    expr: coalesce(STCDT, '')
+  - name: STCD3
+    type: string
+    expr: coalesce(STCD3, '')
+  - name: STCD4
+    type: string
+    expr: coalesce(STCD4, '')
+  - name: STCD5
+    type: string
+    expr: coalesce(STCD5, '')
+  - name: STCD6
+    type: string
+    expr: coalesce(STCD6, '')
+  - name: XICMS
+    type: string
+    expr: coalesce(XICMS, '')
+  - name: XXIPI
+    type: string
+    expr: coalesce(XXIPI, '')
+  - name: XSUBT
+    type: string
+    expr: coalesce(XSUBT, '')
+  - name: CFOPC
+    type: string
+    expr: coalesce(CFOPC, '')
+  - name: TXLW1
+    type: string
+    expr: coalesce(TXLW1, '')
+  - name: TXLW2
+    type: string
+    expr: coalesce(TXLW2, '')
+  - name: CCC01
+    type: string
+    expr: coalesce(CCC01, '')
+  - name: CCC02
+    type: string
+    expr: coalesce(CCC02, '')
+  - name: CCC03
+    type: string
+    expr: coalesce(CCC03, '')
+  - name: CCC04
+    type: string
+    expr: coalesce(CCC04, '')
+  - name: BONDED_AREA_CONFIRM
+    type: string
+    expr: coalesce(BONDED_AREA_CONFIRM, '')
+  - name: DONATE_MARK
+    type: string
+    expr: coalesce(DONATE_MARK, '')
+  - name: CONSOLIDATE_INVOICE
+    type: string
+    expr: coalesce(CONSOLIDATE_INVOICE, '')
+  - name: ALLOWANCE_TYPE
+    type: string
+    expr: coalesce(ALLOWANCE_TYPE, '')
+  - name: EINVOICE_MODE
+    type: string
+    expr: coalesce(EINVOICE_MODE, '')
+  - name: CASSD
+    type: string
+    expr: coalesce(CASSD, '')
+  - name: KNURL
+    type: string
+    expr: coalesce(KNURL, '')
+  - name: J_1KFREPRE
+    type: string
+    expr: coalesce(J_1KFREPRE, '')
+  - name: J_1KFTBUS
+    type: string
+    expr: coalesce(J_1KFTBUS, '')
+  - name: J_1KFTIND
+    type: string
+    expr: coalesce(J_1KFTIND, '')
+  - name: CONFS
+    type: string
+    expr: coalesce(CONFS, '')
+  - name: UPDAT
+    type: string
+    expr: coalesce(UPDAT, '')
+  - name: UPTIM
+    type: string
+    expr: coalesce(UPTIM, '')
+  - name: NODEL
+    type: string
+    expr: coalesce(NODEL, '')
+  - name: DEAR6
+    type: string
+    expr: coalesce(DEAR6, '')
+  - name: DELIVERY_DATE_RULE
+    type: string
+    expr: coalesce(DELIVERY_DATE_RULE, '')
+  - name: CVP_XBLCK
+    type: string
+    expr: coalesce(CVP_XBLCK, '')
+  - name: SUFRAMA
+    type: string
+    expr: coalesce(SUFRAMA, '')
+  - name: RG
+    type: string
+    expr: coalesce(RG, '')
+  - name: EXP
+    type: string
+    expr: coalesce(EXP, '')
+  - name: UF
+    type: string
+    expr: coalesce(UF, '')
+  - name: RGDATE
+    type: string
+    expr: coalesce(RGDATE, '')
+  - name: PEQUIP
+    type: string
+    expr: coalesce(PEQUIP, '')

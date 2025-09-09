@@ -1,0 +1,4 @@
+y2363:
+  - name: ABRVW
+    type: string
+    expr: coalesce(ABRVW, '')

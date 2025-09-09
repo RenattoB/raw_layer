@@ -1,0 +1,25 @@
+# ──────────────────────────────────────────────────────────────
+#  client_profiling  ·  mongo_backoffice  ·  sync HOURLY
+# ──────────────────────────────────────────────────────────────
+db         : mongo_backoffice
+collection : surveys
+
+enabled    : true
+frequency  : hourly            #   «hourly» | «daily»
+
+# ── esquema ---------------------------------------------------
+schema_group : back_office
+schema_name  : surveys
+
+# ── tabla Delta destino ---------------------------------------
+datalake_table : mongo_sync_${env}.mongo_backoffice.surveys
+
+# ── particionado ---------------------------------------------
+partition_cols : []            # sin partición
+
+# ── opciones de escritura ------------------------------------
+write_options:
+  mode           : overwrite
+  overwriteSchema: true
+
+retention_days : 7

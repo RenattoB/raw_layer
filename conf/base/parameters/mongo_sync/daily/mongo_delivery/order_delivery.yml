@@ -1,0 +1,22 @@
+# ──────────────────────────────────────────────────────────────
+#  order_delivery  ·  mongo_delivery  ·  sync DAILY
+# ──────────────────────────────────────────────────────────────
+db         : mongo_delivery
+collection : order_delivery
+
+enabled    : true
+frequency  : daily
+
+schema_group : delivery
+schema_name  : order_delivery
+
+datalake_table : mongo_sync_${env}.mongo_delivery.order_delivery
+
+partition_cols : []  # Sin partición definida por ahora
+
+write_options:
+  mode                    : overwrite
+  mergeSchema             : true
+  partitionOverwriteMode  : dynamic
+
+retention_days : 7

@@ -1,0 +1,30 @@
+item_group_config:
+- metadata: {}
+  name: _id
+  nullable: true
+  type: string
+- metadata: {}
+  name: sales_office
+  nullable: true
+  type: string
+- metadata: {}
+  name: article_group
+  nullable: true
+  type: string
+- metadata: {}
+  name: reason
+  nullable: true
+  type: string
+- metadata: {}
+  name: material
+  nullable: true
+  type: string
+- metadata: {}
+  name: operation_type
+  nullable: true
+  type: string
+- metadata: {}
+  name: doc_type
+  nullable: true
+  type: string
+

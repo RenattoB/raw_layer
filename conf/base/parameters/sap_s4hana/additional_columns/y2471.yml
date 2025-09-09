@@ -1,0 +1,9 @@
+y2471:
+  - name: 'DATE'
+    type: string
+    expr: >-
+      date_format(to_date(FECHA, 'yyyy-MM-dd'), 'yyyyMMdd')
+  - name: 'FECHADATA'
+    type: string
+    expr: >-
+      substring(FECHADATA,1,10)

@@ -1,0 +1,1025 @@
+kna1:
+  - metadata: {}
+    name: KUNNR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LAND1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: NAME1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: NAME2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ORT01
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSTLZ
+    nullable: true
+    type: string
+  - metadata: {}
+    name: REGIO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: SORTL
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STRAS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TELF1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TELFX
+    nullable: true
+    type: string
+  - metadata: {}
+    name: XCPDK
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ADRNR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: MCOD1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: MCOD2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: MCOD3
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ANRED
+    nullable: true
+    type: string
+  - metadata: {}
+    name: AUFSD
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BAHNE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BAHNS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BBBNR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BBSNR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BEGRU
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BRSCH
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BUBKZ
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DATLT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ERDAT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ERNAM
+    nullable: true
+    type: string
+  - metadata: {}
+    name: EXABL
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FAKSD
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FISKN
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KNAZK
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KNRZA
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KONZS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KTOKD
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KUKLA
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LIFNR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LIFSD
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LOCCO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LOEVM
+    nullable: true
+    type: string
+  - metadata: {}
+    name: NAME3
+    nullable: true
+    type: string
+  - metadata: {}
+    name: NAME4
+    nullable: true
+    type: string
+  - metadata: {}
+    name: NIELS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ORT02
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PFACH
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSTL2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: COUNC
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CITYC
+    nullable: true
+    type: string
+  - metadata: {}
+    name: RPMKR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: SPERR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: SPRAS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STCD1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STCD2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STKZA
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STKZU
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TELBX
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TELF2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TELTX
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TELX1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LZONE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: XZEMP
+    nullable: true
+    type: string
+  - metadata: {}
+    name: VBUND
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STCEG
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DEAR1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DEAR2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DEAR3
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DEAR4
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DEAR5
+    nullable: true
+    type: string
+  - metadata: {}
+    name: GFORM
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BRAN1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BRAN2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BRAN3
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BRAN4
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BRAN5
+    nullable: true
+    type: string
+  - metadata: {}
+    name: EKONT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: UMSAT
+    nullable: true
+    type: 'decimal(38,18)'
+  - metadata: {}
+    name: UMJAH
+    nullable: true
+    type: string
+  - metadata: {}
+    name: UWAER
+    nullable: true
+    type: string
+  - metadata: {}
+    name: JMZAH
+    nullable: true
+    type: string
+  - metadata: {}
+    name: JMJAH
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KATR1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KATR2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KATR3
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KATR4
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KATR5
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KATR6
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KATR7
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KATR8
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KATR9
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KATR10
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STKZN
+    nullable: true
+    type: string
+  - metadata: {}
+    name: UMSA1
+    nullable: true
+    type: 'decimal(38,18)'
+  - metadata: {}
+    name: TXJCD
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PERIV
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ABRVW
+    nullable: true
+    type: string
+  - metadata: {}
+    name: INSPBYDEBI
+    nullable: true
+    type: string
+  - metadata: {}
+    name: INSPATDEBI
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KTOCD
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PFORT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: WERKS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DTAMS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DTAWS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DUEFL
+    nullable: true
+    type: string
+  - metadata: {}
+    name: HZUOR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: SPERZ
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ETIKG
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CIVVE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: MILVE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KDKG1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KDKG2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KDKG3
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KDKG4
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KDKG5
+    nullable: true
+    type: string
+  - metadata: {}
+    name: XKNZA
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FITYP
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STCDT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STCD3
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STCD4
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STCD5
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STCD6
+    nullable: true
+    type: string
+  - metadata: {}
+    name: XICMS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: XXIPI
+    nullable: true
+    type: string
+  - metadata: {}
+    name: XSUBT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CFOPC
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TXLW1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TXLW2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CCC01
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CCC02
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CCC03
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CCC04
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BONDED_AREA_CONFIRM
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DONATE_MARK
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CONSOLIDATE_INVOICE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ALLOWANCE_TYPE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: EINVOICE_MODE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CASSD
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KNURL
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_1KFREPRE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_1KFTBUS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_1KFTIND
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CONFS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: UPDAT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: UPTIM
+    nullable: true
+    type: string
+  - metadata: {}
+    name: NODEL
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DEAR6
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DELIVERY_DATE_RULE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CVP_XBLCK
+    nullable: true
+    type: string
+  - metadata: {}
+    name: SUFRAMA
+    nullable: true
+    type: string
+  - metadata: {}
+    name: RG
+    nullable: true
+    type: string
+  - metadata: {}
+    name: EXP
+    nullable: true
+    type: string
+  - metadata: {}
+    name: UF
+    nullable: true
+    type: string
+  - metadata: {}
+    name: RGDATE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: RIC
+    nullable: true
+    type: string
+  - metadata: {}
+    name: RNE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: RNEDATE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CNAE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LEGALNAT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CRTN
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ICMSTAXPAY
+    nullable: true
+    type: string
+  - metadata: {}
+    name: INDTYP
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TDT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: COMSIZE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DECREGPC
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PH_BIZ_STYLE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PAYTRSN
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KNA1_EEW_CUST
+    nullable: true
+    type: string
+  - metadata: {}
+    name: RULE_EXCLUSION
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KNA1_ADDR_EEW_CUST
+    nullable: true
+    type: string
+  - metadata: {}
+    name: /VSO/R_PALHGT
+    nullable: true
+    type: 'decimal(38,18)'
+  - metadata: {}
+    name: /VSO/R_PAL_UL
+    nullable: true
+    type: string
+  - metadata: {}
+    name: /VSO/R_PK_MAT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: /VSO/R_MATPAL
+    nullable: true
+    type: string
+  - metadata: {}
+    name: /VSO/R_I_NO_LYR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: /VSO/R_ONE_MAT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: /VSO/R_ONE_SORT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: /VSO/R_ULD_SIDE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: /VSO/R_LOAD_PREF
+    nullable: true
+    type: string
+  - metadata: {}
+    name: /VSO/R_DPOINT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ALC
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PMT_OFFICE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FEE_SCHEDULE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DUNS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DUNS4
+    nullable: true
+    type: string
+  - metadata: {}
+    name: SAM_UE_ID
+    nullable: true
+    type: string
+  - metadata: {}
+    name: SAM_EFT_IND
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSOFG
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSOIS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSON1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSON2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSON3
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSOVN
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSOTL
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSOHS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSOST
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSOO1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSOO2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSOO3
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSOO4
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSOO5
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_1IEXCD
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_1IEXRN
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_1IEXRG
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_1IEXDI
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_1IEXCO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_1ICSTNO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_1ILSTNO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_1IPANNO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_1IEXCICU
+    nullable: true
+    type: string
+  - metadata: {}
+    name: AEDAT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: USNAM
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_1ISERN
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_1IPANREF
+    nullable: true
+    type: string
+  - metadata: {}
+    name: GST_TDS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GETYP
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GREFTYP
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PSPNR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: COAUFNR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GAGEXT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GAGINT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GAGDUMI
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GAGSTDI
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LGORT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KOKRS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: KOSTL
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GABGLG
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GABGVG
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GABRART
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GSTDMON
+    nullable: true
+    type: 'decimal(38,18)'
+  - metadata: {}
+    name: J_3GSTDTAG
+    nullable: true
+    type: 'decimal(38,18)'
+  - metadata: {}
+    name: J_3GTAGMON
+    nullable: true
+    type: 'decimal(38,18)'
+  - metadata: {}
+    name: J_3GZUGTAG
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GMASCHB
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GMEINSA
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GKEINSA
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GBLSPER
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GKLEIVO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GCALID
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GVMONAT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GABRKEN
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GLABRECH
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GAABRECH
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GZUTVHLG
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GNEGMEN
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GFRISTLO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GEMINBE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GFMGUE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GZUSCHUE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GSCHPRS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: J_3GINVSTA
+    nullable: true
+    type: string
+  - metadata: {}
+    name: /SAPCEM/DBER
+    nullable: true
+    type: string
+  - metadata: {}
+    name: /SAPCEM/KVMEQ
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CALIMENTOS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TMBEBIDAS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TMALIMENTOS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TMOTROS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PEQUIP
+    nullable: true
+    type: string

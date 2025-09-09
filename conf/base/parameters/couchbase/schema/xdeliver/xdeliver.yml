@@ -1,0 +1,105 @@
+country_settings:
+  - metadata: {}
+    name: _id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: atomicTaskSettings
+    nullable: true
+    type:
+      fields:
+      type: struct
+  - metadata: {}
+    name: channelSettings
+    nullable: true
+    type:
+      containsNull: true
+      elementType: string
+      type: array
+  - metadata: {}
+    name: countryName
+    nullable: true
+    type: string
+  - metadata: {}
+    name: currencyPrefix
+    nullable: true
+    type: string
+  - metadata: {}
+    name: emojiFlagUnicode
+    nullable: true
+    type: string
+  - metadata: {}
+    name: featureToggles
+    nullable: true
+    type:
+      containsNull: true
+      elementType: string
+      type: array
+  - metadata: {}
+    name: finishDayHour
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: isDecimal
+    nullable: true
+    type: boolean
+  - metadata: {}
+    name: isPriceWithTax
+    nullable: true
+    type: boolean
+  - metadata: {}
+    name: maxDistance
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: paymentMethods
+    nullable: true
+    type:
+      containsNull: true
+      elementType: string
+      type: array
+  - metadata: {}
+    name: phoneCodePrefix
+    nullable: true
+    type: string
+  - metadata: {}
+    name: sapCountryCode
+    nullable: true
+    type: string
+  - metadata: {}
+    name: taxesConfig
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        fields:
+        - metadata: {}
+          name: name
+          nullable: true
+          type: string
+        - metadata: {}
+          name: rate
+          nullable: true
+          type: double
+        type: struct
+      type: array
+  - metadata: {}
+    name: maxDistanceVisit
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: phoneDigitsAmount
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: enable
+    nullable: true
+    type: boolean
+  - metadata: {}
+    name: maxScaleFactor
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: timeZone
+    nullable: true
+    type: string

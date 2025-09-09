@@ -1,0 +1,58 @@
+mard:
+  - name: LVORM
+    type: string
+    expr: coalesce(LVORM, '')
+  - name: SPERR
+    type: string
+    expr: coalesce(SPERR, '')
+  - name: KZILL
+    type: string
+    expr: coalesce(KZILL, '')
+  - name: KZILQ
+    type: string
+    expr: coalesce(KZILQ, '')
+  - name: KZILE
+    type: string
+    expr: coalesce(KZILE, '')
+  - name: KZILS
+    type: string
+    expr: coalesce(KZILS, '')
+  - name: KZVLL
+    type: string
+    expr: coalesce(KZVLL, '')
+  - name: KZVLQ
+    type: string
+    expr: coalesce(KZVLQ, '')
+  - name: KZVLE
+    type: string
+    expr: coalesce(KZVLE, '')
+  - name: KZVLS
+    type: string
+    expr: coalesce(KZVLS, '')
+  - name: DISKZ
+    type: string
+    expr: coalesce(DISKZ, '')
+  - name: LSOBS
+    type: string
+    expr: coalesce(LSOBS, '')
+  - name: HERKL
+    type: string
+    expr: coalesce(HERKL, '')
+  - name: EXPPG
+    type: string
+    expr: coalesce(EXPPG, '')
+  - name: EXVER
+    type: string
+    expr: coalesce(EXVER, '')
+  - name: DLINL
+    type: string
+    expr: coalesce(DLINL, '')
+  - name: LGPBE
+    type: string
+    expr: coalesce(LGPBE, '')
+  - name: PRCTL
+    type: string
+    expr: coalesce(PRCTL, '')
+  - name: LWMKB
+    type: string
+    expr: coalesce(LWMKB, '')

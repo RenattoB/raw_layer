@@ -1,0 +1,204 @@
+ekbe:
+  cols:
+    - name: EBELN
+      rename: documento_compras_cd
+      type: string
+    - name: EBELP
+      rename: posicion_registro_cd
+      type: string
+    - name: ZEKKN
+      type: string
+    - name: VGABE
+      type: string
+    - name: GJAHR
+      type: string
+    - name: BELNR
+      type: string
+    - name: BUZEI
+      type: string
+    - name: BEWTP
+      type: string
+    - name: BWART
+      rename: clase_movimiento_cd
+      type: string
+    - name: BUDAT
+      type: string
+    - name: MENGE
+      rename: cantidad_cd
+      type: double
+    - name: BPMNG
+      type: double
+    - name: DMBTR
+      type: double
+    - name: WRBTR
+      type: double
+    - name: WAERS
+      type: string
+    - name: AREWR
+      type: double
+    - name: WESBS
+      type: double
+    - name: BPWES
+      type: double
+    - name: SHKZG
+      rename: tipo_indicador_cd
+      type: string
+    - name: BWTAR
+      type: string
+    - name: ELIKZ
+      type: string
+    - name: XBLNR
+      type: string
+    - name: LFGJA
+      type: string
+    - name: LFBNR
+      type: string
+    - name: LFPOS
+      type: string
+    - name: GRUND
+      type: string
+    - name: CPUDT
+      type: string
+    - name: CPUTM
+      type: string
+    - name: REEWR
+      type: double
+    - name: EVERE
+      type: string
+    - name: REFWR
+      type: double
+    - name: MATNR
+      rename: material_id
+      type: string
+    - name: WERKS
+      type: string
+    - name: XWSBR
+      type: string
+    - name: ETENS
+      type: string
+    - name: KNUMV
+      type: string
+    - name: MWSKZ
+      type: string
+    - name: LSMNG
+      type: double
+    - name: LSMEH
+      type: string
+    - name: EMATN
+      type: string
+    - name: AREWW
+      type: double
+    - name: HSWAE
+      type: string
+    - name: BAMNG
+      type: double
+    - name: CHARG
+      type: string
+    - name: BLDAT
+      type: string
+    - name: XWOFF
+      type: string
+    - name: XUNPL
+      type: string
+    - name: ERNAM
+      type: string
+    - name: SRVPOS
+      type: string
+    - name: PACKNO
+      type: string
+    - name: INTROW
+      type: string
+    - name: BEKKN
+      type: string
+    - name: LEMIN
+      type: string
+    - name: AREWB
+      type: double
+    - name: REWRB
+      type: double
+    - name: SAPRL
+      type: string
+    - name: MENGE_POP
+      type: double
+    - name: BPMNG_POP
+      type: double
+    - name: DMBTR_POP
+      type: double
+    - name: WRBTR_POP
+      type: double
+    - name: WESBB
+      type: double
+    - name: BPWEB
+      type: double
+    - name: WEORA
+      type: string
+    - name: AREWR_POP
+      type: double
+    - name: KUDIF
+      type: double
+    - name: RETAMT_FC
+      type: double
+    - name: RETAMT_LC
+      type: double
+    - name: RETAMTP_FC
+      type: double
+    - name: RETAMTP_LC
+      type: double
+    - name: XMACC
+      type: string
+    - name: WKURS
+      type: double
+    - name: INV_ITEM_ORIGIN
+      type: string
+    - name: VBELN_ST
+      type: string
+    - name: VBELP_ST
+      type: string
+    - name: SGT_SCAT
+      type: string
+    - name: ET_UPD
+      type: string
+    - name: J_SC_DIE_COMP_F
+      type: string
+    - name: EMPRESA
+      type: string
+    - name: SOURCE
+      type: string
+    - name: fuente_cd
+      type: string
+    - name: execution_date_dt
+      type: timestamp
+    - name: TAX_COUNTRY
+      type: string
+    - name: _DATAAGING
+      type: string
+    - name: SESUOM
+      type: string
+    - name: LOGSY
+      type: string
+    - name: /CWM/BAMNG
+      type: double
+    - name: /CWM/WESBS
+      type: double
+    - name: /CWM/TY2TQ
+      type: string
+    - name: /CWM/WESBB
+      type: double
+    - name: FSH_SEASON_YEAR
+      type: string
+    - name: FSH_SEASON
+      type: string
+    - name: FSH_COLLECTION
+      type: string
+    - name: FSH_THEME
+      type: string
+    - name: QTY_DIFF
+      type: double
+    - name: WRF_CHARSTC1
+      type: string
+    - name: WRF_CHARSTC2
+      type: string
+    - name: WRF_CHARSTC3
+      type: string
+    - name: integration_country_cd
+      type: string

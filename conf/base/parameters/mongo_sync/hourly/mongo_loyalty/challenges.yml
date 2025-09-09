@@ -1,0 +1,18 @@
+db         : mongo_loyalty
+collection : challenges
+
+enabled    : true
+frequency  : hourly
+
+schema_group : loyalty
+schema_name  : challenges
+
+datalake_table : mongo_sync_${env}.mongo_loyalty.challenges
+
+partition_cols : []
+
+write_options:
+  mode           : overwrite
+  overwriteSchema: true
+
+retention_days : 7

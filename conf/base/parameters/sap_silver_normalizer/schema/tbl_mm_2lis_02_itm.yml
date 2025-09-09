@@ -1,0 +1,259 @@
+tbl_mm_2lis_02_itm:
+  cols:
+    - name: ROCANCEL
+      type: string
+    - name: BEDAT
+      type: date
+    - name: BSART
+      rename: clase_documento_compra_cd
+      type: string
+    - name: BSTYP
+      type: string
+    - name: BUDAT
+      type: date
+    - name: EBELN
+      rename: documento_compras_cd
+      type: string
+    - name: EKGRP
+      type: string
+    - name: EKORG
+      type: string
+    - name: HWAER
+      type: string
+    - name: KDATB
+      type: date
+    - name: KDATE
+      type: date
+    - name: LBLIF
+      type: string
+    - name: LIFNR
+      type: string
+    - name: LIFRE
+      type: string
+    - name: LLIEF
+      type: string
+    - name: LOGSY
+      type: string
+    - name: ORGLOGSY
+      type: string
+    - name: RESWK
+      type: string
+    - name: STATU
+      type: string
+    - name: SYDAT
+      type: date
+    - name: WAERS
+      type: string
+    - name: WKURS
+      type: double
+    - name: BUKRS
+      type: string
+    - name: ZZERNAM
+      type: string
+    - name: ZZIHREZ
+      type: string
+    - name: ZZINCO1
+      type: string
+    - name: ZZINCO2
+      type: string
+    - name: ZZTERM
+      type: string
+    - name: AFNAM
+      type: string
+    - name: AKTNR
+      type: string
+    - name: AKTWE
+      type: double
+    - name: ALAV
+      type: double
+    - name: ALIEF
+      type: double
+    - name: BSGRU
+      type: string
+    - name: BWAPPLNM
+      type: string
+    - name: BWVORG
+      type: string
+    - name: EBELP
+      rename: posicion_registro_cd
+      type: string
+    - name: ELIKZ
+      type: string
+    - name: EMATN
+      type: string
+    - name: EREKZ
+      type: string
+    - name: KONNR
+      type: string
+    - name: KTMNG
+      type: double
+    - name: KTPNR
+      type: string
+    - name: KZMAB
+      type: string
+    - name: KZPOS
+      type: string
+    - name: KZTAB
+      type: string
+    - name: LAVI
+      type: double
+    - name: LFZTA
+      type: double
+    - name: LGORT
+      type: string
+    - name: LMEIN
+      type: string
+    - name: MABW
+      type: double
+    - name: MATKL
+      type: string
+    - name: MATNR
+      rename: material_id
+      type: string
+    - name: MEINS
+      type: string
+    - name: MENGE
+      rename: cantidad_cd
+      type: double
+    - name: NETPR
+      type: double
+    - name: NETWR
+      type: double
+    - name: PEINH
+      type: double
+    - name: PSTYP
+      type: string
+    - name: PWEV
+      type: double
+    - name: PWFR
+      type: double
+    - name: PWMT
+      type: double
+    - name: PWTT
+      type: double
+    - name: PWWE
+      type: double
+    - name: REPOS
+      type: string
+    - name: TABW
+      type: double
+    - name: TXZ01
+      type: string
+    - name: UMREN
+      type: double
+    - name: UMREZ
+      rename: cantidad_unidades_val
+      type: double
+    - name: WEBRE
+      type: string
+    - name: WEPOS
+      type: string
+    - name: WERKS
+      rename: centro_suministrador_id
+      type: string
+    - name: XERSY
+      type: string
+    - name: ZWERT
+      type: double
+    - name: BANFN
+      type: string
+    - name: BNFPO
+      type: string
+    - name: BPRME
+      type: string
+    - name: BPUMN
+      type: double
+    - name: BPUMZ
+      type: double
+    - name: BRTWR
+      type: double
+    - name: EFFWR
+      type: double
+    - name: EFFWR_R
+      type: double
+    - name: EGLKZ
+      type: string
+    - name: IDNLF
+      type: string
+    - name: LOEKZ
+      type: string
+    - name: TWRKZ
+      type: string
+    - name: WEUNB
+      type: string
+    - name: ZZPACKNO
+      type: string
+    - name: PERIV
+      type: string
+    - name: QUAN_INT
+      type: double
+    - name: TIME_INT
+      type: double
+    - name: NOTIME
+      type: double
+    - name: NOQUAN
+      type: double
+    - name: NOPOS
+      type: double
+    - name: PWLIF
+      type: string
+    - name: PREST
+      type: string
+    - name: PLIWK
+      type: string
+    - name: PLIEF
+      type: string
+    - name: PBEST
+      type: string
+    - name: MGABW
+      type: double
+    - name: LFABW
+      type: double
+    - name: MAXBW
+      type: double
+    - name: VVABW
+      type: double
+    - name: UZEIT
+      type: string
+    - name: MCEX_UEBTO
+      type: double
+    - name: MCEX_UEBTK
+      type: string
+    - name: MCEX_UNTTO
+      type: double
+    - name: ZZFECHA_ENTREGA
+      type: date
+    - name: ZZSERVICIO
+      type: string
+    - name: ZZFECHA_ACEPT
+      type: string
+    - name: ZZQTY_SERVPED
+      type: double
+    - name: ZZQTY_SERVENT
+      type: double
+    - name: ZZFRGKE
+      type: string
+    - name: ZZKONNR
+      type: string
+    - name: ZZBRTWR
+      type: double
+    - name: ZZBANFN
+      type: string
+    - name: ZZBEDNR
+      type: string
+    - name: ZZBNFPO
+      type: string
+    - name: UPD_DATE
+      type: timestamp
+    - name: CALYEAR
+      type: string
+    - name: CALMONTH
+      type: string
+    - name: CALMONTH2
+      type: string
+    - name: CALWEEK
+      type: integer
+    - name: fuente_cd
+      type: string
+    - name: execution_date_dt
+      type: timestamp

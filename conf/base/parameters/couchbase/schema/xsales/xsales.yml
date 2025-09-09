@@ -1,0 +1,154 @@
+document_data_flow:
+  - metadata: {}
+    name: clientId
+    nullable: true
+    type: string
+  - metadata: {}
+    name: country
+    nullable: true
+    type: string
+  - metadata: {}
+    name: createdAt
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: date
+    nullable: true
+    type: string
+  - metadata: {}
+    name: dateOperation
+    nullable: true
+    type: string
+  - metadata: {}
+    name: email
+    nullable: true
+    type: string
+  - metadata: {}
+    name: establishmentAddress
+    nullable: true
+    type: string
+  - metadata: {}
+    name: files
+    nullable: true
+    type:
+      containsNull: true
+      elementType: string
+      type: array
+  - metadata: {}
+    name: geolocation
+    nullable: true
+    type:
+      fields:
+      - metadata: {}
+        name: latitude
+        nullable: true
+        type: double
+      - metadata: {}
+        name: longitude
+        nullable: true
+        type: double
+      type: struct
+  - metadata: {}
+    name: isChangeData
+    nullable: true
+    type: boolean
+  - metadata: {}
+    name: isFileUpload
+    nullable: true
+    type: boolean
+  - metadata: {}
+    name: nameClient
+    nullable: true
+    type: string
+  - metadata: {}
+    name: personalIdentification
+    nullable: true
+    type: string
+  - metadata: {}
+    name: recoverDate
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: route
+    nullable: true
+    type: string
+  - metadata: {}
+    name: statusDelivery
+    nullable: true
+    type: string
+  - metadata: {}
+    name: taxIdentification
+    nullable: true
+    type: string
+  - metadata: {}
+    name: uProcess
+    nullable: true
+    type: string
+  - metadata: {}
+    name: updatedAt
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: establishmentName
+    nullable: true
+    type: string
+  - metadata: {}
+    name: operation
+    nullable: true
+    type: string
+  - metadata: {}
+    name: phone
+    nullable: true
+    type: string
+
+response_atomic_task:
+  - metadata: {}
+    name: statusDelivery
+    nullable: true
+    type: string
+  - metadata: {}
+    name: atomicTaskId
+    nullable: true
+    type: string
+  - metadata: {}
+    name: clientId
+    nullable: true
+    type: string
+  - metadata: {}
+    name: countryCode
+    nullable: true
+    type: string
+  - metadata: {}
+    name: date
+    nullable: true
+    type: string
+  - metadata: {}
+    name: externalId
+    nullable: true
+    type: string
+  - metadata: {}
+    name: reason
+    nullable: true
+    type: string
+  - metadata: {}
+    name: response
+    nullable: true
+    type:
+      fields:
+      - metadata: {}
+        name: data
+        nullable: true
+        type: string
+      - metadata: {}
+        name: success
+        nullable: true
+        type: boolean
+      type: struct
+  - metadata: {}
+    name: status
+    nullable: true
+    type: boolean
+  - metadata: {}
+    name: responseDate
+    nullable: true
+    type: timestamp

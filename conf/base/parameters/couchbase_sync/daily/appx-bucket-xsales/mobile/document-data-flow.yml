@@ -1,0 +1,60 @@
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  document_data_flow  ·  mobile  ·  Sync Daily Multi-Country
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# Couchbase source configuration
+bucket: appx-bucket-xsales
+scope: mobile
+collection: document-data-flow
+
+enabled: true
+frequency: daily
+
+# ┌─────────────────────────────────────────────────────────────┐
+# │ Multi-Country Configuration                                 │
+# └─────────────────────────────────────────────────────────────┘
+multi_country_sync: true
+
+# Lista de países a procesar (por defecto todos)
+countries_to_process: [gt, hn, sv, ni, pe, ec, pr, jm]
+
+# Campo que contiene el código de país en Couchbase
+country_field: countryCode  # Ajustar según la colección (country, country_cd, countryCode, etc.)
+
+# ┌─────────────────────────────────────────────────────────────┐
+# │ Filter Configuration                                        │
+# └─────────────────────────────────────────────────────────────┘
+# Filtro adicional (además del país) - Opcional
+# Se combinará con el filtro de país automáticamente
+#filter_expr: "date >= $$MIN_DATE AND date <= $$TODAY"
+#days_back: 7  # Para calcular MIN_DATE
+
+# ┌─────────────────────────────────────────────────────────────┐
+# │ Schema & Destination                                        │
+# └─────────────────────────────────────────────────────────────┘
+schema_group: xsales
+schema_name: document_data_flow
+
+# Tabla destino - se creará en el schema 'xsales'
+datalake_table: couchbase_sync_${env}.xsales.document_data_flow
+
+# Particionamiento por país y fecha
+# NOTA: Usar el nombre real del campo, no variable
+partition_cols: [countryCode]  # Cambiar 'countryCode' por el campo real si es diferente
+
+# ┌─────────────────────────────────────────────────────────────┐
+# │ Write Options                                               │
+# └─────────────────────────────────────────────────────────────┘
+write_options:
+  mode: overwrite
+  mergeSchema: true
+  partitionOverwriteMode: dynamic  # Solo sobrescribe particiones específicas
+
+retention_days: 30
+
+# ┌─────────────────────────────────────────────────────────────┐
+# │ Couchbase Read Options                                      │
+# └─────────────────────────────────────────────────────────────┘
+couchbase_options:
+  idFieldName: __META_ID
+  timeout: 60s  # Aumentar si hay muchos datos

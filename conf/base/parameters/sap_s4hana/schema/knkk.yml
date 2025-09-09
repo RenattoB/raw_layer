@@ -1,0 +1,89 @@
+knkk:
+  - metadata: {}
+    name: PARTNER
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CREDIT_SGMNT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CREDIT_LIMIT
+    nullable: true
+    type: 'decimal(17,2)'
+  - metadata: {}
+    name: XBLOCKED
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LIMIT_VALID_DATE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LIMIT_CHG_DATE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: COORDINATOR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CUST_GROUP
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FOLLOW_UP_DT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CRED_LIM_CALC
+    nullable: true
+    type: 'decimal(17,2)'
+  - metadata: {}
+    name: XCRITICAL
+    nullable: true
+    type: string
+  - metadata: {}
+    name: X_LIMIT_ZERO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BLOCK_REASON
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CRED_LIM_REQ
+    nullable: true
+    type: 'decimal(17,2)'
+  - metadata: {}
+    name: AUTOMATIC_REQ
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LIM_VAL_DATE_REQ
+    nullable: true
+    type: string
+  - metadata: {}
+    name: REQ_DATE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ITEM_ERROR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LOG_HNDL
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DUMMY_SGM_INCL_EEW_PS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ZZSBGRP
+    nullable: true
+    type: string
+  - metadata: {}
+    name: SKFOR
+    nullable: true
+    type: 'decimal(38,18)'

@@ -1,0 +1,18 @@
+db         : mongo_loyalty          # fuente real → loyalty-digital / loyalty
+collection : challenges_config
+
+enabled    : true
+frequency  : hourly
+
+schema_group : commercial_activities   # así figura el schema YAML
+schema_name  : challenges-config       # respeta el guion
+
+datalake_table : mongo_sync_${env}.mongo_loyalty.challenges_config
+
+partition_cols : []
+
+write_options:
+  mode           : overwrite
+  overwriteSchema: true
+
+retention_days : 7

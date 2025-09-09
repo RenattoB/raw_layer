@@ -1,0 +1,22 @@
+dsd_vc_vl:
+  - name: TRAIL
+    type: string
+    expr: coalesce(TRAIL, '')
+  - name: SPOINT
+    type: string
+    expr: coalesce(SPOINT, '')
+  - name: EPOINT
+    type: string
+    expr: coalesce(EPOINT, '')
+  - name: DRIVER2
+    type: string
+    expr: coalesce(DRIVER2, '')
+  - name: XLOCK
+    type: string
+    expr: coalesce(XLOCK, '')
+  - name: INACTIV
+    type: string
+    expr: coalesce(INACTIV, '')
+  - name: AENAM
+    type: string
+    expr: coalesce(AENAM, '')

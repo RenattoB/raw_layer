@@ -1,0 +1,35 @@
+y2061:
+  - name: DATUM
+    type: string
+    expr: >-
+      date_format(to_date(DATUM, 'yyyy-MM-dd'), 'yyyyMMdd')
+  - name: KVGR2
+    type: string
+    expr: coalesce(KVGR2, '')
+  - name: HEREDAR
+    type: string
+    expr: coalesce(HEREDAR, '')
+  - name: MATNR
+    type: string
+    expr: coalesce(MATNR, '')
+  - name: KVGR4
+    type: string
+    expr: coalesce(KVGR4, '')
+  - name: TMBEBIDAS
+    type: string
+    expr: coalesce(TMBEBIDAS, '')
+  - name: REGION
+    type: string
+    expr: coalesce(REGION, '')
+  - name: BZIRK
+    type: string
+    expr: coalesce(BZIRK, '')
+  - name: KUNAG
+    type: string
+    expr: coalesce(KUNAG, '')
+  - name: VKGRP
+    type: string
+    expr: coalesce(VKGRP, '')
+  - name: BRSCH
+    type: string
+    expr: coalesce(BRSCH, '')

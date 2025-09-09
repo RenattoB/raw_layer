@@ -1,0 +1,270 @@
+visit:
+- metadata: {}
+  name: _id
+  nullable: true
+  type: string
+- metadata: {}
+  name: _class
+  nullable: true
+  type: string
+- metadata: {}
+  name: client_id
+  nullable: true
+  type: string
+- metadata: {}
+  name: clients_total
+  nullable: true
+  type: integer
+- metadata: {}
+  name: country_code
+  nullable: true
+  type: string
+- metadata: {}
+  name: created_at
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: date
+  nullable: true
+  type: string
+- metadata: {}
+  name: deliveries
+  nullable: true
+  type:
+    containsNull: true
+    elementType:
+      fields:
+      - metadata: {}
+        name: delivery_type
+        nullable: true
+        type: string
+      - metadata: {}
+        name: internal_id
+        nullable: true
+        type: string
+      - metadata: {}
+        name: items
+        nullable: true
+        type:
+          containsNull: true
+          elementType:
+            fields:
+            - metadata: {}
+              name: amount
+              nullable: true
+              type: long
+            - metadata: {}
+              name: brand
+              nullable: true
+              type: string
+            - metadata: {}
+              name: code_reject
+              nullable: true
+              type: string
+            - metadata: {}
+              name: customer_order_number
+              nullable: true
+              type: string
+            - metadata: {}
+              name: description_reject
+              nullable: true
+              type: string
+            - metadata: {}
+              name: quantity_change
+              nullable: true
+              type: long
+            - metadata: {}
+              name: quantity_original
+              nullable: true
+              type: long
+            - metadata: {}
+              name: sku
+              nullable: true
+              type: string
+            - metadata: {}
+              name: source
+              nullable: true
+              type: string
+            - metadata: {}
+              name: title
+              nullable: true
+              type: string
+            - metadata: {}
+              name: type
+              nullable: true
+              type: string
+            - metadata: {}
+              name: unit
+              nullable: true
+              type: string
+            type: struct
+          type: array
+      - metadata: {}
+        name: order_id
+        nullable: true
+        type: string
+      - metadata: {}
+        name: payment_method_collect
+        nullable: true
+        type:
+          containsNull: true
+          elementType: string
+          type: array
+      - metadata: {}
+        name: task_type
+        nullable: true
+        type: string
+      - metadata: {}
+        name: task_type_name
+        nullable: true
+        type: string
+      type: struct
+    type: array
+- metadata: {}
+  name: last_process_event
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: route
+  nullable: true
+  type: string
+- metadata: {}
+  name: scheduled_payments
+  nullable: true
+  type:
+    containsNull: true
+    elementType: string
+    type: array
+- metadata: {}
+  name: transport_id
+  nullable: true
+  type: string
+- metadata: {}
+  name: updated_at
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: status_sync_ev
+  nullable: true
+  type: string
+
+order_delivery:
+- metadata: {}
+  name: _id
+  nullable: true
+  type: string
+- metadata: {}
+  name: _class
+  nullable: true
+  type: string
+- metadata: {}
+  name: client_id
+  nullable: true
+  type: string
+- metadata: {}
+  name: country
+  nullable: true
+  type: string
+- metadata: {}
+  name: createdDate
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: order_date
+  nullable: true
+  type: string
+- metadata: {}
+  name: route_id
+  nullable: true
+  type: string
+- metadata: {}
+  name: transport_id
+  nullable: true
+  type: string
+- metadata: {}
+  name: customer_order_number
+  nullable: true
+  type: string
+- metadata: {}
+  name: driver_id
+  nullable: true
+  type: string
+- metadata: {}
+  name: reason_delivery
+  nullable: true
+  type: string
+- metadata: {}
+  name: items
+  nullable: true
+  type:
+    type: array
+    containsNull: true
+    elementType:
+      type: struct
+      fields:
+      - metadata: {}
+        name: item_number
+        nullable: true
+        type: string
+      - metadata: {}
+        name: quantity
+        nullable: true
+        type: string
+      - metadata: {}
+        name: unit_measurement
+        nullable: true
+        type: string
+      - metadata: {}
+        name: material
+        nullable: true
+        type: string
+      - metadata: {}
+        name: units_per_package
+        nullable: true
+        type: integer
+
+delivery_event:
+- metadata: {}
+  name: _id
+  nullable: true
+  type: string
+- metadata: {}
+  name: type
+  nullable: true
+  type: string
+- metadata: {}
+  name: route
+  nullable: true
+  type: string
+- metadata: {}
+  name: transport_id
+  nullable: true
+  type: string
+- metadata: {}
+  name: country_code
+  nullable: true
+  type: string
+- metadata: {}
+  name: is_processing_open_route
+  nullable: true
+  type: boolean
+- metadata: {}
+  name: is_open_route
+  nullable: true
+  type: boolean
+- metadata: {}
+  name: start_date
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: end_date
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: date
+  nullable: true
+  type: string
+- metadata: {}
+  name: created_at
+  nullable: true
+  type: timestamp

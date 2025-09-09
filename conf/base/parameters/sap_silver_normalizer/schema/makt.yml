@@ -1,0 +1,19 @@
+makt:
+  cols:
+    - name: MATNR
+      rename: material_id
+      type: string
+    - name: SPRAS
+      rename: idioma_cd
+      type: string
+    - name: MAKTX
+      rename: material_descripcion_txt
+      type: string
+    - name: MAKTG
+      type: string
+    - name: EMPRESA
+      type: string
+    - name: SOURCE
+      type: string
+    - name: fuente_cd
+      type: string

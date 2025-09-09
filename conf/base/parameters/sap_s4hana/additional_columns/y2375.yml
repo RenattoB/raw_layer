@@ -1,0 +1,13 @@
+y2375:
+  - name: ENVASE
+    type: string
+    expr: coalesce(ENVASE, '')
+  - name: CAGA
+    type: string
+    expr: coalesce(CAGA, '')
+  - name: CODCAJILLA
+    type: string
+    expr: coalesce(CODCAJILLA, '')
+  - name: DESCTAM
+    type: string
+    expr: coalesce(DESCTAM, '')

@@ -1,0 +1,121 @@
+mard:
+  cols:
+    - name: MATNR
+      rename: material_id
+      type: string
+    - name: WERKS
+      rename: centro_suministrador_id
+      type: string
+    - name: LGORT
+      rename: almacen_cd
+      type: string
+    - name: PSTAT
+      rename: estado_actual_stock_cd
+      type: string
+    - name: LVORM
+      rename: marca_borrado_almacen_cd
+      type: string
+    - name: LFGJA
+      rename: anio_actual_cd
+      type: string
+    - name: LFMON
+      rename: mes_actual_cd
+      type: string
+    - name: SPERR
+      type: string
+    - name: LABST
+      rename: inventario_disponible_cd
+      type: double
+    - name: UMLME
+      rename: monto_stock_trasladado_cd
+      type: double
+    - name: INSME
+      type: double
+    - name: EINME
+      type: double
+    - name: SPEME
+      type: double
+    - name: RETME
+      type: double
+    - name: VMLAB
+      type: double
+    - name: VMUML
+      type: double
+    - name: VMINS
+      type: double
+    - name: VMEIN
+      type: double
+    - name: VMSPE
+      type: double
+    - name: VMRET
+      type: double
+    - name: KZILL
+      type: string
+    - name: KZILQ
+      type: string
+    - name: KZILE
+      type: string
+    - name: KZILS
+      type: string
+    - name: KZVLL
+      type: string
+    - name: KZVLQ
+      type: string
+    - name: KZVLE
+      type: string
+    - name: KZVLS
+      type: string
+    - name: DISKZ
+      type: string
+    - name: LSOBS
+      type: string
+    - name: LMINB
+      type: double
+    - name: LBSTF
+      type: double
+    - name: HERKL
+      type: string
+    - name: EXPPG
+      type: string
+    - name: EXVER
+      type: string
+    - name: LGPBE
+      type: string
+    - name: KLABS
+      type: double
+    - name: KINSM
+      type: double
+    - name: KEINM
+      type: double
+    - name: KSPEM
+      type: double
+    - name: DLINL
+      type: string
+    - name: PRCTL
+      type: string
+    - name: ERSDA
+      type: string
+    - name: VKLAB
+      type: double
+    - name: VKUML
+      type: double
+    - name: LWMKB
+      type: string
+    - name: BSKRF
+      type: double
+    - name: MDRUE
+      type: string
+    - name: MDJIN
+      type: string
+    - name: EMPRESA
+      type: string
+    - name: SOURCE
+      type: string
+    - name: fuente_cd
+      type: string
+    - name: MEINS
+      type: string
+    - name: integration_country_cd
+      type: string
+    - name: fecha_ingesta_dt
+      type: string

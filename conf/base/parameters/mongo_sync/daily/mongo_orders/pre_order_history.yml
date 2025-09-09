@@ -1,0 +1,35 @@
+# ───────────────────────────────────────────────────────────────
+#  Mongo DB → Delta Lake – Pre-Order History (sólo registros con
+#  loyalty_bonus ≠ null )
+# ───────────────────────────────────────────────────────────────
+
+db         : mongo_orders
+collection : pre_order_history
+
+enabled    : true
+frequency  : daily                # ← el job DAILY lo recogerá
+
+# ────── (opcional) grupo y nombre de esquema ──────
+schema_group: loyalty
+schema_name : pre_order_history
+
+# Tabla Delta de destino
+datalake_table: mongo_sync_${env}.mongo_orders.pre_order_history_loyalty
+
+# Partición (mismo efecto que .partitionBy("delivery_date"))
+#partition:
+#  columns: ["delivery_date"]
+
+write_options:              # ← Todos los valores se pasaran directamente a .options()
+  mode                 : overwrite
+  overwriteSchema      : true
+#  mergeSchema          : true          # En caso de existir partición
+#  partitionOverwriteMode: dynamic      # En caso de existir partición
+
+retention_days: 7
+
+# Pipeline (Ojo el pipeline se serializa tal-cual a JSON)
+pipeline:
+  - "$match":
+      loyalty_bonus:
+        "$ne": null

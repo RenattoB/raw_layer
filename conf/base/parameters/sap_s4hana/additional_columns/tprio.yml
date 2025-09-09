@@ -1,0 +1,4 @@
+tprio:
+  - name: 'APRIO'
+    type: string
+    expr: coalesce(APRIO, '')

@@ -1,0 +1,7 @@
+y2203:
+  - name: ARTICULOBONI
+    type: string
+    expr: coalesce(ARTICULOBONI, '')
+  - name: CANAL
+    type: string
+    expr: coalesce(CANAL, '')

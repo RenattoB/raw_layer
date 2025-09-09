@@ -1,0 +1,405 @@
+adrc:
+  - metadata: {}
+    name: ADDRNUMBER
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DATE_FROM
+    nullable: true
+    type: string
+  - metadata: {}
+    name: NATION
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DATE_TO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TITLE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: NAME1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: NAME2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: NAME3
+    nullable: true
+    type: string
+  - metadata: {}
+    name: NAME4
+    nullable: true
+    type: string
+  - metadata: {}
+    name: NAME_TEXT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: NAME_CO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CITY1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CITY2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CITY_CODE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CITYP_CODE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: HOME_CITY
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CITYH_CODE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CHCKSTATUS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: REGIOGROUP
+    nullable: true
+    type: string
+  - metadata: {}
+    name: POST_CODE1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: POST_CODE2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: POST_CODE3
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PCODE1_EXT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PCODE2_EXT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PCODE3_EXT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PO_BOX
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DONT_USE_P
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PO_BOX_NUM
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PO_BOX_LOC
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CITY_CODE2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PO_BOX_REG
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PO_BOX_CTY
+    nullable: true
+    type: string
+  - metadata: {}
+    name: POSTALAREA
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TRANSPZONE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STREET
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DONT_USE_S
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STREETCODE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STREETABBR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: HOUSE_NUM1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: HOUSE_NUM2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: HOUSE_NUM3
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STR_SUPPL1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STR_SUPPL2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: STR_SUPPL3
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LOCATION
+    nullable: true
+    type: string
+  - metadata: {}
+    name: BUILDING
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FLOOR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ROOMNUMBER
+    nullable: true
+    type: string
+  - metadata: {}
+    name: COUNTRY
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LANGU
+    nullable: true
+    type: string
+  - metadata: {}
+    name: REGION
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ADDR_GROUP
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FLAGGROUPS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PERS_ADDR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: SORT1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: SORT2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: SORT_PHN
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DEFLT_COMM
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TEL_NUMBER
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TEL_EXTENS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FAX_NUMBER
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FAX_EXTENS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FLAGCOMM2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FLAGCOMM3
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FLAGCOMM4
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FLAGCOMM5
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FLAGCOMM6
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FLAGCOMM7
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FLAGCOMM8
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FLAGCOMM9
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FLAGCOMM10
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FLAGCOMM11
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FLAGCOMM12
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FLAGCOMM13
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ADDRORIGIN
+    nullable: true
+    type: string
+  - metadata: {}
+    name: MC_NAME1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: MC_CITY1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: MC_STREET
+    nullable: true
+    type: string
+  - metadata: {}
+    name: EXTENSION1
+    nullable: true
+    type: string
+  - metadata: {}
+    name: EXTENSION2
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TIME_ZONE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TAXJURCODE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ADDRESS_ID
+    nullable: true
+    type: string
+  - metadata: {}
+    name: LANGU_CREA
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ADRC_UUID
+    nullable: true
+    type: string
+  - metadata: {}
+    name: UUID_BELATED
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ID_CATEGORY
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ADRC_ERR_STATUS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PO_BOX_LOBBY
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DELI_SERV_TYPE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DELI_SERV_NUMBER
+    nullable: true
+    type: string
+  - metadata: {}
+    name: COUNTY_CODE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: COUNTY
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TOWNSHIP_CODE
+    nullable: true
+    type: string
+  - metadata: {}
+    name: TOWNSHIP
+    nullable: true
+    type: string
+  - metadata: {}
+    name: MC_COUNTY
+    nullable: true
+    type: string
+  - metadata: {}
+    name: MC_TOWNSHIP
+    nullable: true
+    type: string
+  - metadata: {}
+    name: XPCPT
+    nullable: true
+    type: string
+  - metadata: {}
+    name: _DATAAGING
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DUNS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DUNSP4
+    nullable: true
+    type: string

@@ -1,0 +1,25 @@
+# ──────────────────────────────────────────────────────────────
+#  atomic_task  ·  mongo_backoffice  ·  sync HOURLY
+# ──────────────────────────────────────────────────────────────
+db         : mongo_backoffice
+collection : atomic_task
+
+enabled    : true
+frequency  : hourly            #   «hourly» | «daily»
+
+# ── esquema ---------------------------------------------------
+schema_group : back_office
+schema_name  : atomic_task
+
+# ── tabla Delta destino ---------------------------------------
+datalake_table : mongo_sync_${env}.mongo_backoffice.atomic_task
+
+# ── particionado ---------------------------------------------
+partition_cols : []            # sin partición
+
+# ── opciones de escritura ------------------------------------
+write_options:
+  mode           : overwrite
+  overwriteSchema: true
+
+retention_days : 7

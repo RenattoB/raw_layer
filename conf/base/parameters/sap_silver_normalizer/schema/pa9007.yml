@@ -1,0 +1,80 @@
+pa9007:
+  cols:
+    - name: PERNR
+      rename: personal_id
+      type: string
+    - name: SUBTY
+      type: string
+    - name: OBJPS
+      type: string
+    - name: SPRPS
+      type: string
+    - name: ENDDA
+      rename: fecha_fin_validez_dt
+      type: string
+    - name: BEGDA
+      type: string
+    - name: SEQNR
+      type: string
+    - name: AEDTM
+      type: string
+    - name: UNAME
+      type: string
+    - name: HISTO
+      type: string
+    - name: ITXEX
+      type: string
+    - name: REFEX
+      type: string
+    - name: ORDEX
+      type: string
+    - name: ITBLD
+      type: string
+    - name: PREAS
+      type: string
+    - name: FLAG1
+      type: string
+    - name: FLAG2
+      type: string
+    - name: FLAG3
+      type: string
+    - name: FLAG4
+      type: string
+    - name: RESE1
+      type: string
+    - name: RESE2
+      type: string
+    - name: GRPVL
+      type: string
+    - name: FUPPP
+      rename: funcion_empleado_cd
+      type: string
+    - name: ESPPP
+      type: double
+    - name: CODCE
+      type: string
+    - name: BASE
+      type: double
+    - name: PORFIJO
+      type: double
+    - name: PORVARIABLE
+      type: double
+    - name: VKBUR
+      rename: oficina_de_ventas_id
+      type: string
+    - name: EMPRESA
+      type: string
+    - name: SOURCE
+      type: string
+    - name: fuente_cd
+      type: string
+    - name: execution_date_dt
+      type: timestamp
+    - name: ODQ_CHANGEMODE
+      type: string
+    - name: ODQ_ENTITYCNTR
+      type: double
+    - name: _SEQUENCENUMBER
+      type: double
+    - name: integration_country_cd
+      type: string

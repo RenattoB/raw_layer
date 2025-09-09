@@ -1,0 +1,25 @@
+# ─────────────────────────────────────────────────────────
+#  Mongo → Delta sync config  ·  log_order_status_transaction
+# ─────────────────────────────────────────────────────────
+db         : mongo_loyalty
+collection : log_order_status_transaction
+
+enabled    : true
+frequency  : daily          # («hourly» | «daily»)
+
+# ── esquema (en conf.base.parameters.mongo.schema) ───────
+schema_group : loyalty
+schema_name  : log_order_status_transaction
+
+# ── tabla Delta destino ──────────────────────────────────
+datalake_table : mongo_sync_${env}.mongo_loyalty.log_order_status_transaction
+
+# ── particionado (none) ─────────────────────────────────
+partition_cols : []          # sin partición
+
+# ── opciones de escritura ───────────────────────────────
+write_options:
+  mode           : overwrite
+  overwriteSchema: true
+
+retention_days : 7

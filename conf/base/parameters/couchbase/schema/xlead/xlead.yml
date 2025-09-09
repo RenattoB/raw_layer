@@ -1,0 +1,61 @@
+client_visit:
+  - metadata: {}
+    name: customerCode
+    nullable: true
+    type: string
+  - metadata: {}
+    name: date
+    nullable: true
+    type: string
+  - metadata: {}
+    name: endDatetime
+    nullable: true
+    type: string
+  - metadata: {}
+    name: externalId
+    nullable: true
+    type: string
+  - metadata: {}
+    name: isInFrequency
+    nullable: true
+    type: boolean
+  - metadata: {}
+    name: lastModifiedAt
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: orderLatitude
+    nullable: true
+    type: double
+  - metadata: {}
+    name: orderLongitude
+    nullable: true
+    type: double
+  - metadata: {}
+    name: purchased
+    nullable: true
+    type: boolean
+  - metadata: {}
+    name: reason
+    nullable: true
+    type: string
+  - metadata: {}
+    name: startDatetime
+    nullable: true
+    type: string
+  - metadata: {}
+    name: statusDelivery
+    nullable: true
+    type: string
+  - metadata: {}
+    name: userId
+    nullable: true
+    type: string
+  - metadata: {}
+    name: version
+    nullable: true
+    type: string
+  - metadata: {}
+    name: volume
+    nullable: true
+    type: long

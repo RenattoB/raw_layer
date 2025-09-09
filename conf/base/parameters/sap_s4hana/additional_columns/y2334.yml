@@ -1,0 +1,141 @@
+y2334:
+  - name: FECHA
+    type: string
+    expr: >-
+      date_format(to_date(FECHADATA, 'yyyyMMdd'), 'yyyy-MM-dd')
+  - name: IDPROCESO
+    type: string
+    expr: coalesce(IDPROCESO, '')
+  - name: POSNR
+    type: string
+    expr: coalesce(POSNR, '')
+  - name: FECHADATA
+    type: string
+    expr: coalesce(FECHADATA, '')
+  - name: CODIGOCLIE
+    type: string
+    expr: coalesce(CODIGOCLIE, '')
+  - name: NOMBRE
+    type: string
+    expr: coalesce(NOMBRE, '')
+  - name: DIRECCION1
+    type: string
+    expr: coalesce(DIRECCION1, '')
+  - name: DIRECCION2
+    type: string
+    expr: coalesce(DIRECCION2, '')
+  - name: DIRECCION3
+    type: string
+    expr: coalesce(DIRECCION3, '')
+  - name: TELEFONO
+    type: string
+    expr: coalesce(TELEFONO, '')
+  - name: CONTACTO
+    type: string
+    expr: coalesce(CONTACTO, '')
+  - name: NIT
+    type: string
+    expr: coalesce(NIT, '')
+  - name: RAZONSOCIAL
+    type: string
+    expr: coalesce(RAZONSOCIAL, '')
+  - name: PORTAPRIORI
+    type: string
+    expr: coalesce(PORTAPRIORI, '')
+  - name: PORTAINNOVA
+    type: string
+    expr: coalesce(PORTAINNOVA, '')
+  - name: INDICADOR1
+    type: string
+    expr: coalesce(INDICADOR1, '')
+  - name: INDICADOR2
+    type: string
+    expr: coalesce(INDICADOR2, '')
+  - name: GRUPOPROD
+    type: string
+    expr: coalesce(GRUPOPROD, '')
+  - name: CONTROLREC
+    type: string
+    expr: coalesce(CONTROLREC, '')
+  - name: INDICADORPOT
+    type: string
+    expr: coalesce(INDICADORPOT, '')
+  - name: LIMITECRE
+    type: string
+    expr: coalesce(LIMITECRE, '')
+  - name: SALDOCPC
+    type: string
+    expr: coalesce(SALDOCPC, '')
+  - name: MONTOCVTAMIN
+    type: string
+    expr: coalesce(MONTOCVTAMIN, '')
+  - name: CAJASCORTESIA
+    type: string
+    expr: coalesce(CAJASCORTESIA, '')
+  - name: CAJASBONI
+    type: string
+    expr: coalesce(CAJASBONI, '')
+  - name: MONTOCVTAMAX
+    type: decimal(17,2)
+    expr: coalesce(MONTOCVTAMAX, '')
+  - name: COORDENADAX
+    type: decimal(16,8)
+    expr: coalesce(COORDENADAX, '')
+  - name: COORDENADAY
+    type: decimal(16,8)
+    expr: coalesce(COORDENADAY, '')
+  - name: IMGEQUIPO1
+    type: string
+    expr: coalesce(IMGEQUIPO1, '')
+  - name: IMGEQUIPO2
+    type: string
+    expr: coalesce(IMGEQUIPO2, '')
+  - name: TIPOEQUI
+    type: string
+    expr: coalesce(TIPOEQUI, '')
+  - name: CATEGCLIE
+    type: string
+    expr: coalesce(CATEGCLIE, '')
+  - name: NIVELPROD
+    type: string
+    expr: coalesce(NIVELPROD, '')
+  - name: TIPDOCCLIE
+    type: string
+    expr: coalesce(TIPDOCCLIE, '')
+  - name: MENSAJE1
+    type: string
+    expr: coalesce(MENSAJE1, '')
+  - name: INDICADORVSC
+    type: string
+    expr: coalesce(INDICADORVSC, '')
+  - name: MENSAJE3
+    type: string
+    expr: coalesce(MENSAJE3, '')
+  - name: MENSAJE4
+    type: string
+    expr: coalesce(MENSAJE4, '')
+  - name: MENSAJE5
+    type: string
+    expr: coalesce(MENSAJE5, '')
+  - name: IMGFAROL
+    type: string
+    expr: coalesce(IMGFAROL, '')
+  - name: CAJASMETA
+    type: string
+    expr: coalesce(CAJASMETA, '')
+  - name: NOESCANEOS
+    type: string
+    expr: coalesce(NOESCANEOS, '')
+  - name: VERESCANEOS
+    type: string
+    expr: coalesce(VERESCANEOS, '')
+  - name: CLIEFFREC
+    type: string
+    expr: coalesce(CLIEFFREC, '')
+  - name: PAIS
+    type: string
+    expr: coalesce(PAIS, '')
+  - name: RUTAVENTA
+    type: string
+    expr: coalesce(RUTAVENTA, '')
+  

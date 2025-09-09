@@ -1,0 +1,49 @@
+pa9009:
+  - name: SUBTY
+    type: string
+    expr: coalesce(SUBTY, '')
+  - name: OBJPS
+    type: string
+    expr: coalesce(OBJPS, '')
+  - name: SPRPS
+    type: string
+    expr: coalesce(SPRPS, '')
+  - name: HISTO
+    type: string
+    expr: coalesce(HISTO, '')
+  - name: ITXEX
+    type: string
+    expr: coalesce(ITXEX, '')
+  - name: REFEX
+    type: string
+    expr: coalesce(REFEX, '')
+  - name: ORDEX
+    type: string
+    expr: coalesce(ORDEX, '')
+  - name: ITBLD
+    type: string
+    expr: coalesce(ITBLD, '')
+  - name: PREAS
+    type: string
+    expr: coalesce(PREAS, '')
+  - name: FLAG1
+    type: string
+    expr: coalesce(FLAG1, '')
+  - name: FLAG2
+    type: string
+    expr: coalesce(FLAG2, '')
+  - name: FLAG3
+    type: string
+    expr: coalesce(FLAG3, '')
+  - name: FLAG4
+    type: string
+    expr: coalesce(FLAG4, '')
+  - name: RESE1
+    type: string
+    expr: coalesce(RESE1, '')
+  - name: RESE2
+    type: string
+    expr: coalesce(RESE2, '')
+  - name: GRPVL
+    type: string
+    expr: coalesce(GRPVL, '')

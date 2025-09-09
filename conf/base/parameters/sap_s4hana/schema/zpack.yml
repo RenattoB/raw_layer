@@ -1,0 +1,41 @@
+zpack:
+  - metadata: {}
+    name: VKORG
+    nullable: true
+    type: string
+  - metadata: {}
+    name: MATPRINC
+    nullable: true
+    type: string
+  - metadata: {}
+    name: MATEQUIV
+    nullable: true
+    type: string
+  - metadata: {}
+    name: QTYPRINC
+    nullable: true
+    type: 'decimal(38,18)'
+  - metadata: {}
+    name: QTYEQUIV
+    nullable: true
+    type: 'decimal(5,0)'
+  - metadata: {}
+    name: ZCTA_COSTO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: ZCTA_INGRESO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: AUFNR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: SPLITAPO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: REGALIA
+    nullable: true
+    type: string

@@ -1,0 +1,4 @@
+y2340:
+  - name: CANJE
+    type: string
+    expr: coalesce(CANJE, '')

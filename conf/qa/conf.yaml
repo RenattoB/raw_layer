@@ -1,0 +1,4 @@
+env: qa
+dls:
+  data:
+    env: dev # data dls only has dev & prd envs

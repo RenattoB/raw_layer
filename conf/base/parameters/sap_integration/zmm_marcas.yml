@@ -1,0 +1,14 @@
+zmm_marcas:
+  countries:
+    core:
+      sources:
+        sap_ecc:
+          enabled: true
+        sap_s4hana:
+          enabled: false
+  databricks_job: 
+    sources:
+      sap_ecc: ETL_BRONZE_PROMOTION_SAP_ECC
+      sap_s4hana: ETL_BRONZE_PROMOTION_SAP_S4HANA
+    layers:
+      sap_integration: ETL_BRONZE_INTEGRATION_MASTER_MATERIAL

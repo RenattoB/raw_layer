@@ -1,0 +1,4 @@
+y2354:
+  - name: CODIGOCLIE
+    type: string
+    expr: lpad(CODIGOCLIE, 10, '0')

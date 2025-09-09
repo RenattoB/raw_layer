@@ -1,0 +1,194 @@
+env: dev
+country_cd: gt
+docs_remote: 'git@github.com:data-docs.git'
+
+dls:
+  env: ${env}
+  # actual data lake storage accounts
+  data:
+    env: ${env}
+    containers:
+      dls_data: dls-data
+      dls_data_topics: dls-fs-dat-confluent
+      ads: documents
+      loyalty: lealtad
+    storage_account: dls0dat0data0lake${oc.select:dls.data.suffix.${.env},''}
+    suffix:
+      prd: 0prd
+  containers:
+    dls_data: dls-data
+    dls-data-topics: dls-fs-dat-confluent
+    ads: documents
+    loyalty: lealtad
+  storage_account: dls0dat0data0lake${oc.select:dls.suffix.${.env},''}
+  storage_account_ads: api0document0${env}
+  suffix:
+    prd: 0prd
+  dls_uri: abfss://${.containers.dls_data}@${.storage_account}.dfs.core.windows.net/
+  dl_uri_loyalty_members: abfss://${.containers.loyalty}@${.storage_account}.dfs.core.windows.net/${path_to_file_members}
+  dl_uri_loyalty: abfss://${.containers.loyalty}@${.storage_account}.dfs.core.windows.net/${path_to_file_rules}
+  dl_uri_loyalty_agencies: abfss://${.containers.loyalty}@${.storage_account}.dfs.core.windows.net/${path_to_file_agencies}
+  dls_uri_audit: abfss://${.containers.dls-data-topics}@${.storage_account}.dfs.core.windows.net/topics/audit-report-created
+  dls_uri_history: abfss://${.containers.dls-data-topics}@${.storage_account}.dfs.core.windows.net/topics/event-pre-history-enrich
+  dl_nps_parameters: abfss://${.containers.dls_data}@${.storage_account}.dfs.core.windows.net/commercial_${dls.env}/nps_data
+  dl_uri_oneclick_nps_to_send: abfss://${.containers.dls_data}@${.storage_account}.dfs.core.windows.net/commercial_${dls.env}/nps_data/to_send/one_click/${country_cd}
+  dl_uri_nps_to_send: abfss://${.containers.dls_data}@${.storage_account}.dfs.core.windows.net/commercial_${dls.env}/nps_data/to_send
+  dls_uri_ads: abfss://${.containers.ads}@${.storage_account_ads}.dfs.core.windows.net/
+
+bronze_catalog: bronze_${dls.env}
+silver_catalog: silver_${dls.env}
+execute_silver: ""
+
+bronze_integration_schema: sap_integration
+
+notification:
+  success:
+    title: JOB SUCCEEDED!
+    msg: This job execution was successful! Please check the logs for more details
+    color: 00FF00
+    status: SUCCESS
+  fail:
+    title: JOB FAILED!
+    msg: This job execution failed! Please check the logs for more details
+    color: red
+    status: FAIL
+
+countries:
+  A: AR
+  E: EC
+  G: GT
+  H: HN
+  J: JM
+  N: NI
+  P: PR
+  R: PE
+  S: SV
+
+country_uri_region_map:
+  ec: SA
+  pe: SA
+  gt: CAS
+  sv: CAS
+  hn: CAS
+  ni: CAS
+  jm: CARIB
+  pr: CARIB
+
+couchbase_settings:
+  connection_identifier: ${oc.select:country_uri_region_map.${country_cd}}
+  uri: COUCHBASE-URI-${oc.select:country_uri_region_map.${country_cd}}
+  username: COUCHBASE-USERNAME-${oc.select:country_uri_region_map.${country_cd}}
+  password: COUCHBASE-PASSWORD-${oc.select:country_uri_region_map.${country_cd}}
+
+etl:
+  bronze_promotion:
+    max_retries: 1
+  bronze_inlet:
+    source_dls_uri: ${dls.dls_uri}
+    source_format: 'parquet'
+    max_retries: 1
+    execution_date_col: 'execution_date_dt'
+    fecha_ingesta_col: 'fecha_ingesta_dt'
+
+quality_assurance:
+  quarantine:
+    prefix: 'quarantine'
+
+
+mongo_sync:
+  # ← Lo que esta acá es la configuración que lee el notebook   src/tasks/mongo_sync/sync_mongo_to_datalake
+  defaults:
+    # Acá se define el schedule que se ejecuta x defecto
+    frequency:       hourly         # «hourly» | «daily»
+    yml_glob:        "**/*.yml"     # patrón dentro de   conf/parameters/mongo_sync/<frequency>/
+    # □ Para lanzamientos manuales se pueden sobre-escribir estos valores lo cual ejecutará solo 1 colección / db
+    db_name:         ""             # ← queda vacío por defecto
+    collection_name: ""             # ← queda vacío por defecto
+
+  # Carpeta raíz donde viven los YAML de sincronización
+  root_path: "conf/base/parameters/mongo_sync"
+
+couchbase_sync:
+  # ← Lo que esta acá es la configuración que lee el notebook   src/tasks/couchbase_sync/sync_couchbase_to_datalake
+  defaults:
+    # Acá se define el schedule que se ejecuta x defecto
+    frequency:       daily          # «hourly» | «daily»
+    yml_glob:        "**/*.yml"     # patrón dentro de   conf/base/parameters/couchbase_sync/<frequency>/
+    max_workers:     4              # número de hilos paralelos para procesamiento
+    batch_size:      0              # 0 = sin lotes, >0 = procesar en lotes
+    # □ Para lanzamientos manuales se pueden sobre-escribir estos valores lo cual ejecutará solo 1 colección / bucket
+    bucket_name:     ""             # ← queda vacío por defecto
+    collection_name: ""             # ← queda vacío por defecto
+
+  # Carpeta raíz donde viven los YAML de sincronización
+  root_path: "conf/base/parameters/couchbase_sync"
+
+mongo_suffix:
+  dev: -digital
+  qa:  -digital
+  prd: ""
+
+mappings:
+  mongo:
+    data-master-digital:       data-master
+    data-integration-digital:  data-integration
+    commercial-activities-digital: commercial-activities
+    loyalty-digital:           loyalty
+    orders-digital:            orders
+
+mongo_loyalty:
+  db: loyalty${mongo_suffix.${env}}
+  loyalty_points: loyalty-points
+  loyalty_points_rules: loyalty-points-rules
+  loyalty_points_redeem: loyalty-points-redeem
+  loyalty_terms_conditions: loyalty-terms-conditions-log
+  loyalty_members: loyalty-members
+  loyalty_bonus_rules: loyalty-bonus-rules
+  loyalty_bonus_client: loyalty-bonus-client
+  challenges: challenges
+  challenges_config: challenges-config
+  log_order_status_transaction: log-order-status-transaction
+
+mongo_data_master:
+  db: data-master${mongo_suffix.${env}}
+  data_enrollment: data-enrollment
+  phones_blacklist: login-black-list-otp
+  contact_phones: contact-phones
+  client_profiling: client-profiling
+
+mongo_commercial_activities:
+  db: commercial-activities${mongo_suffix.${env}}
+  commercial_activities: challenges-config
+  combos: combos
+  pre_order_bonuses: pre-order-bonuses
+
+mongo_orders:
+  db: orders${mongo_suffix.${env}}
+  pre_order_history: pre-order-history
+
+mongo_financial:
+  db: financial
+  credit_store: credit-store-client
+
+mongo_backoffice:
+  db: back-office
+  client_profiling: client-profiling
+  surveys: surveys
+  atomic_task: atomic_task
+  battles: battles
+
+mongo_delivery:
+  db: delivery
+  order_delivery: order-delivery
+  visit: visit
+  delivery_event: delivery-event
+
+mongo_data_integration:
+  db: data-integration${mongo_suffix.${env}}
+  item_group_config: item-group-config
+
+
+mongo:
+  max_batch_size: 512
+  operation_type: update
+  default_id: _id

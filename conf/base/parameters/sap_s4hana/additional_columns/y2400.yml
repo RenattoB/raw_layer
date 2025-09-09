@@ -1,0 +1,13 @@
+y2400:
+  - name: VKBUR
+    type: string
+    expr: coalesce(VKBUR, '')
+  - name: MATNR
+    type: string
+    expr: coalesce(MATNR, '')
+  - name: MATKL
+    type: string
+    expr: coalesce(MATKL, '')
+  - name: KMEIN
+    type: string
+    expr: coalesce(KMEIN, '')

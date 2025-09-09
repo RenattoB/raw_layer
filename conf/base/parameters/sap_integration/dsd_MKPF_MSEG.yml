@@ -1,0 +1,56 @@
+dsd_MKPF_MSEG:
+  countries:
+    gt:
+      sources:
+        sap_ecc:
+          enabled: true
+        sap_s4hana:
+          enabled: false
+    ec:
+      sources:
+        sap_ecc:
+          enabled: true
+        sap_s4hana:
+          enabled: false
+    sv:
+      sources:
+        sap_ecc:
+          enabled: true
+        sap_s4hana:
+          enabled: false
+    hn:
+      sources:
+        sap_ecc:
+          enabled: true
+        sap_s4hana:
+          enabled: false
+    pe:
+      sources:
+        sap_ecc:
+          enabled: true
+        sap_s4hana:
+          enabled: false
+    pr:
+      sources:
+        sap_ecc:
+          enabled: true
+        sap_s4hana:
+          enabled: false
+    jm:
+      sources:
+        sap_ecc:
+          enabled: true
+        sap_s4hana:
+          enabled: false
+    ni:
+      sources:
+        sap_ecc:
+          enabled: false
+        sap_s4hana:
+          enabled: true
+  databricks_job: 
+    sources:
+      sap_ecc: ETL_BRONZE_PROMOTION_SAP_ECC
+      sap_s4hana: ETL_BRONZE_PROMOTION_SAP_S4HANA
+    layers:
+      sap_integration: ETL_BRONZE_INTEGRATION_ENGINE_CORE

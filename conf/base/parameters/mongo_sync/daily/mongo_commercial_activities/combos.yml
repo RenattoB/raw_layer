@@ -1,0 +1,25 @@
+# ─────────────────────────────────────────────────────────
+#  Mongo → Delta sync config  ·  log_order_status_transaction
+# ─────────────────────────────────────────────────────────
+db         : mongo_commercial_activities
+collection : combos
+
+enabled    : true
+frequency  : daily          # («hourly» | «daily»)
+
+# ── esquema (en conf.base.parameters.mongo.schema) ───────
+schema_group : commercial_activities
+schema_name  : combos
+
+# ── tabla Delta destino ──────────────────────────────────
+datalake_table : mongo_sync_${env}.mongo_commercial_activities.combos
+
+# ── particionado (none) ─────────────────────────────────
+partition_cols : []          # sin partición
+
+# ── opciones de escritura ───────────────────────────────
+write_options:
+  mode           : overwrite
+  overwriteSchema: true
+
+retention_days : 7

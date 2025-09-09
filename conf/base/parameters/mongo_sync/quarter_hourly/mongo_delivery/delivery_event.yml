@@ -1,0 +1,34 @@
+# ──────────────────────────────────────────────────────────────
+#  delivery_event  ·  mongo_delivery  ·  sync quarter_hourly
+# ──────────────────────────────────────────────────────────────
+db         : mongo_delivery
+collection : delivery_event
+
+enabled    : true
+frequency  : quarter_hourly            #   «hourly» | «daily» | «quarter_hourly»
+
+# ── esquema ---------------------------------------------------
+schema_group : delivery
+schema_name  : delivery_event
+
+# ── tabla Delta destino ---------------------------------------
+datalake_table : mongo_sync_${env}.mongo_delivery.delivery_event
+
+# ── particionado ---------------------------------------------
+partition_cols : ["date","transport_id","type"]            # sin partición
+
+# ── opciones de escritura ------------------------------------
+write_options:
+  mode              : overwrite
+  overwriteSchema   : true
+  mergeSchema       : true
+  partitionOverwriteMode: dynamic
+
+pipeline:
+  - "$match":
+      "$expr":
+        "$gte":
+          - { "$dateFromString": { "dateString": "$date", "format": "%Y-%m-%d" } }
+          - { "$dateSubtract": { "startDate": "$$NOW", "unit": "day", "amount": 2 } }
+
+retention_days : 7

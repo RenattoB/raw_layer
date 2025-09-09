@@ -1,0 +1,304 @@
+adrc:
+  - name: ADDRNUMBER
+    type: string
+    expr: coalesce(ADDRNUMBER, '')
+  - name: DATE_FROM
+    type: string
+    expr: coalesce(DATE_FROM, '')
+  - name: NATION
+    type: string
+    expr: coalesce(NATION, '')
+  - name: DATE_TO
+    type: string
+    expr: coalesce(DATE_TO, '')
+  - name: TITLE
+    type: string
+    expr: coalesce(TITLE, '')
+  - name: NAME1
+    type: string
+    expr: coalesce(NAME1, '')
+  - name: NAME2
+    type: string
+    expr: coalesce(NAME2, '')
+  - name: NAME3
+    type: string
+    expr: coalesce(NAME3, '')
+  - name: NAME4
+    type: string
+    expr: coalesce(NAME4, '')
+  - name: NAME_TEXT
+    type: string
+    expr: coalesce(NAME_TEXT, '')
+  - name: NAME_CO
+    type: string
+    expr: coalesce(NAME_CO, '')
+  - name: CITY1
+    type: string
+    expr: coalesce(CITY1, '')
+  - name: CITY2
+    type: string
+    expr: coalesce(CITY2, '')
+  - name: CITY_CODE
+    type: string
+    expr: coalesce(CITY_CODE, '')
+  - name: CITYP_CODE
+    type: string
+    expr: coalesce(CITYP_CODE, '')
+  - name: HOME_CITY
+    type: string
+    expr: coalesce(HOME_CITY, '')
+  - name: CITYH_CODE
+    type: string
+    expr: coalesce(CITYH_CODE, '')
+  - name: CHCKSTATUS
+    type: string
+    expr: coalesce(CHCKSTATUS, '')
+  - name: REGIOGROUP
+    type: string
+    expr: coalesce(REGIOGROUP, '')
+  - name: POST_CODE1
+    type: string
+    expr: coalesce(POST_CODE1, '')
+  - name: POST_CODE2
+    type: string
+    expr: coalesce(POST_CODE2, '')
+  - name: POST_CODE3
+    type: string
+    expr: coalesce(POST_CODE3, '')
+  - name: PCODE1_EXT
+    type: string
+    expr: coalesce(PCODE1_EXT, '')
+  - name: PCODE2_EXT
+    type: string
+    expr: coalesce(PCODE2_EXT, '')
+  - name: PCODE3_EXT
+    type: string
+    expr: coalesce(PCODE3_EXT, '')
+  - name: PO_BOX
+    type: string
+    expr: coalesce(PO_BOX, '')
+  - name: DONT_USE_P
+    type: string
+    expr: coalesce(DONT_USE_P, '')
+  - name: PO_BOX_NUM
+    type: string
+    expr: coalesce(PO_BOX_NUM, '')
+  - name: PO_BOX_LOC
+    type: string
+    expr: coalesce(PO_BOX_LOC, '')
+  - name: CITY_CODE2
+    type: string
+    expr: coalesce(CITY_CODE2, '')
+  - name: PO_BOX_REG
+    type: string
+    expr: coalesce(PO_BOX_REG, '')
+  - name: PO_BOX_CTY
+    type: string
+    expr: coalesce(PO_BOX_CTY, '')
+  - name: POSTALAREA
+    type: string
+    expr: coalesce(POSTALAREA, '')
+  - name: TRANSPZONE
+    type: string
+    expr: coalesce(TRANSPZONE, '')
+  - name: STREET
+    type: string
+    expr: coalesce(STREET, '')
+  - name: DONT_USE_S
+    type: string
+    expr: coalesce(DONT_USE_S, '')
+  - name: STREETCODE
+    type: string
+    expr: coalesce(STREETCODE, '')
+  - name: STREETABBR
+    type: string
+    expr: coalesce(STREETABBR, '')
+  - name: HOUSE_NUM1
+    type: string
+    expr: coalesce(HOUSE_NUM1, '')
+  - name: HOUSE_NUM2
+    type: string
+    expr: coalesce(HOUSE_NUM2, '')
+  - name: HOUSE_NUM3
+    type: string
+    expr: coalesce(HOUSE_NUM3, '')
+  - name: STR_SUPPL1
+    type: string
+    expr: coalesce(STR_SUPPL1, '')
+  - name: STR_SUPPL2
+    type: string
+    expr: coalesce(STR_SUPPL2, '')
+  - name: STR_SUPPL3
+    type: string
+    expr: coalesce(STR_SUPPL3, '')
+  - name: LOCATION
+    type: string
+    expr: coalesce(LOCATION, '')
+  - name: BUILDING
+    type: string
+    expr: coalesce(BUILDING, '')
+  - name: FLOOR
+    type: string
+    expr: coalesce(FLOOR, '')
+  - name: ROOMNUMBER
+    type: string
+    expr: coalesce(ROOMNUMBER, '')
+  - name: COUNTRY
+    type: string
+    expr: coalesce(COUNTRY, '')
+  - name: LANGU
+    type: string
+    expr: coalesce(LANGU, '')
+  - name: REGION
+    type: string
+    expr: coalesce(REGION, '')
+  - name: ADDR_GROUP
+    type: string
+    expr: coalesce(ADDR_GROUP, '')
+  - name: FLAGGROUPS
+    type: string
+    expr: coalesce(FLAGGROUPS, '')
+  - name: PERS_ADDR
+    type: string
+    expr: coalesce(PERS_ADDR, '')
+  - name: SORT1
+    type: string
+    expr: coalesce(SORT1, '')
+  - name: SORT2
+    type: string
+    expr: coalesce(SORT2, '')
+  - name: SORT_PHN
+    type: string
+    expr: coalesce(SORT_PHN, '')
+  - name: DEFLT_COMM
+    type: string
+    expr: coalesce(DEFLT_COMM, '')
+  - name: TEL_NUMBER
+    type: string
+    expr: coalesce(TEL_NUMBER, '')
+  - name: TEL_EXTENS
+    type: string
+    expr: coalesce(TEL_EXTENS, '')
+  - name: FAX_NUMBER
+    type: string
+    expr: coalesce(FAX_NUMBER, '')
+  - name: FAX_EXTENS
+    type: string
+    expr: coalesce(FAX_EXTENS, '')
+  - name: FLAGCOMM2
+    type: string
+    expr: coalesce(FLAGCOMM2, '')
+  - name: FLAGCOMM3
+    type: string
+    expr: coalesce(FLAGCOMM3, '')
+  - name: FLAGCOMM4
+    type: string
+    expr: coalesce(FLAGCOMM4, '')
+  - name: FLAGCOMM5
+    type: string
+    expr: coalesce(FLAGCOMM5, '')
+  - name: FLAGCOMM6
+    type: string
+    expr: coalesce(FLAGCOMM6, '')
+  - name: FLAGCOMM7
+    type: string
+    expr: coalesce(FLAGCOMM7, '')
+  - name: FLAGCOMM8
+    type: string
+    expr: coalesce(FLAGCOMM8, '')
+  - name: FLAGCOMM9
+    type: string
+    expr: coalesce(FLAGCOMM9, '')
+  - name: FLAGCOMM10
+    type: string
+    expr: coalesce(FLAGCOMM10, '')
+  - name: FLAGCOMM11
+    type: string
+    expr: coalesce(FLAGCOMM11, '')
+  - name: FLAGCOMM12
+    type: string
+    expr: coalesce(FLAGCOMM12, '')
+  - name: FLAGCOMM13
+    type: string
+    expr: coalesce(FLAGCOMM13, '')
+  - name: ADDRORIGIN
+    type: string
+    expr: coalesce(ADDRORIGIN, '')
+  - name: MC_NAME1
+    type: string
+    expr: coalesce(MC_NAME1, '')
+  - name: MC_CITY1
+    type: string
+    expr: coalesce(MC_CITY1, '')
+  - name: MC_STREET
+    type: string
+    expr: coalesce(MC_STREET, '')
+  - name: EXTENSION1
+    type: string
+    expr: coalesce(EXTENSION1, '')
+  - name: EXTENSION2
+    type: string
+    expr: coalesce(EXTENSION2, '')
+  - name: TIME_ZONE
+    type: string
+    expr: coalesce(TIME_ZONE, '')
+  - name: TAXJURCODE
+    type: string
+    expr: coalesce(TAXJURCODE, '')
+  - name: ADDRESS_ID
+    type: string
+    expr: coalesce(ADDRESS_ID, '')
+  - name: LANGU_CREA
+    type: string
+    expr: coalesce(LANGU_CREA, '')
+  - name: ADRC_UUID
+    type: string
+    expr: coalesce(ADRC_UUID, '')
+  - name: UUID_BELATED
+    type: string
+    expr: coalesce(UUID_BELATED, '')
+  - name: ID_CATEGORY
+    type: string
+    expr: coalesce(ID_CATEGORY, '')
+  - name: ADRC_ERR_STATUS
+    type: string
+    expr: coalesce(ADRC_ERR_STATUS, '')
+  - name: PO_BOX_LOBBY
+    type: string
+    expr: coalesce(PO_BOX_LOBBY, '')
+  - name: DELI_SERV_TYPE
+    type: string
+    expr: coalesce(DELI_SERV_TYPE, '')
+  - name: DELI_SERV_NUMBER
+    type: string
+    expr: coalesce(DELI_SERV_NUMBER, '')
+  - name: COUNTY_CODE
+    type: string
+    expr: coalesce(COUNTY_CODE, '')
+  - name: COUNTY
+    type: string
+    expr: coalesce(COUNTY, '')
+  - name: TOWNSHIP_CODE
+    type: string
+    expr: coalesce(TOWNSHIP_CODE, '')
+  - name: TOWNSHIP
+    type: string
+    expr: coalesce(TOWNSHIP, '')
+  - name: MC_COUNTY
+    type: string
+    expr: coalesce(MC_COUNTY, '')
+  - name: MC_TOWNSHIP
+    type: string
+    expr: coalesce(MC_TOWNSHIP, '')
+  - name: XPCPT
+    type: string
+    expr: coalesce(XPCPT, '')
+  - name: _DATAAGING
+    type: string
+    expr: coalesce(_DATAAGING, '')
+  - name: DUNS
+    type: string
+    expr: coalesce(DUNS, '')
+  - name: DUNSP4
+    type: string
+    expr: coalesce(DUNSP4, '')

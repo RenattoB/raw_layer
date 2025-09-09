@@ -1,0 +1,278 @@
+bsid:
+  - name: UMSKS
+    type: string
+    expr: coalesce(UMSKS, '')
+  - name: UMSKZ
+    type: string
+    expr: coalesce(UMSKZ, '')
+  - name: AUGBL
+    type: string
+    expr: coalesce(AUGBL, '')
+  - name: ZUONR
+    type: string
+    expr: coalesce(ZUONR, '')
+  - name: ZUMSK
+    type: string
+    expr: coalesce(ZUMSK, '')
+  - name: GSBER
+    type: string
+    expr: coalesce(GSBER, '')
+  - name: MWSKZ
+    type: string
+    expr: coalesce(MWSKZ, '')
+  - name: PROJN
+    type: string
+    expr: coalesce(PROJN, '')
+  - name: AUFNR
+    type: string
+    expr: coalesce(AUFNR, '')
+  - name: ANLN1
+    type: string
+    expr: coalesce(ANLN1, '')
+  - name: ANLN2
+    type: string
+    expr: coalesce(ANLN2, '')
+  - name: FILKD
+    type: string
+    expr: coalesce(FILKD, '')
+  - name: ZTERM
+    type: string
+    expr: coalesce(ZTERM, '')
+  - name: ZLSCH
+    type: string
+    expr: coalesce(ZLSCH, '')
+  - name: ZLSPR
+    type: string
+    expr: coalesce(ZLSPR, '')
+  - name: ZBFIX
+    type: string
+    expr: coalesce(ZBFIX, '')
+  - name: HBKID
+    type: string
+    expr: coalesce(HBKID, '')
+  - name: BVTYP
+    type: string
+    expr: coalesce(BVTYP, '')
+  - name: REBZG
+    type: string
+    expr: coalesce(REBZG, '')
+  - name: ANFBN
+    type: string
+    expr: coalesce(ANFBN, '')
+  - name: ANFBU
+    type: string
+    expr: coalesce(ANFBU, '')
+  - name: MANSP
+    type: string
+    expr: coalesce(MANSP, '')
+  - name: MSCHL
+    type: string
+    expr: coalesce(MSCHL, '')
+  - name: MABER
+    type: string
+    expr: coalesce(MABER, '')
+  - name: XNETB
+    type: string
+    expr: coalesce(XNETB, '')
+  - name: XANET
+    type: string
+    expr: coalesce(XANET, '')
+  - name: XCPDD
+    type: string
+    expr: coalesce(XCPDD, '')
+  - name: XINVE
+    type: string
+    expr: coalesce(XINVE, '')
+  - name: XZAHL
+    type: string
+    expr: coalesce(XZAHL, '')
+  - name: MWSK1
+    type: string
+    expr: coalesce(MWSK1, '')
+  - name: MWSK2
+    type: string
+    expr: coalesce(MWSK2, '')
+  - name: MWSK3
+    type: string
+    expr: coalesce(MWSK3, '')
+  - name: BSTAT
+    type: string
+    expr: coalesce(BSTAT, '')
+  - name: VBUND
+    type: string
+    expr: coalesce(VBUND, '')
+  - name: VBELN
+    type: string
+    expr: coalesce(VBELN, '')
+  - name: REBZT
+    type: string
+    expr: coalesce(REBZT, '')
+  - name: INFAE
+    type: string
+    expr: coalesce(INFAE, '')
+  - name: STCEG
+    type: string
+    expr: coalesce(STCEG, '')
+  - name: EGBLD
+    type: string
+    expr: coalesce(EGBLD, '')
+  - name: EGLLD
+    type: string
+    expr: coalesce(EGLLD, '')
+  - name: RSTGR
+    type: string
+    expr: coalesce(RSTGR, '')
+  - name: XNOZA
+    type: string
+    expr: coalesce(XNOZA, '')
+  - name: VERTT
+    type: string
+    expr: coalesce(VERTT, '')
+  - name: VERTN
+    type: string
+    expr: coalesce(VERTN, '')
+  - name: VBEWA
+    type: string
+    expr: coalesce(VBEWA, '')
+  - name: WVERW
+    type: string
+    expr: coalesce(WVERW, '')
+  - name: NPLNR
+    type: string
+    expr: coalesce(NPLNR, '')
+  - name: XEGDR
+    type: string
+    expr: coalesce(XEGDR, '')
+  - name: XRAGL
+    type: string
+    expr: coalesce(XRAGL, '')
+  - name: UZAWE
+    type: string
+    expr: coalesce(UZAWE, '')
+  - name: XSTOV
+    type: string
+    expr: coalesce(XSTOV, '')
+  - name: XREF1
+    type: string
+    expr: coalesce(XREF1, '')
+  - name: XREF2
+    type: string
+    expr: coalesce(XREF2, '')
+  - name: XARCH
+    type: string
+    expr: coalesce(XARCH, '')
+  - name: LZBKZ
+    type: string
+    expr: coalesce(LZBKZ, '')
+  - name: LANDL
+    type: string
+    expr: coalesce(LANDL, '')
+  - name: IMKEY
+    type: string
+    expr: coalesce(IMKEY, '')
+  - name: VBEL2
+    type: string
+    expr: coalesce(VBEL2, '')
+  - name: GEBER
+    type: string
+    expr: coalesce(GEBER, '')
+  - name: XNEGP
+    type: string
+    expr: coalesce(XNEGP, '')
+  - name: KOSTL
+    type: string
+    expr: coalesce(KOSTL, '')
+  - name: EMPFB
+    type: string
+    expr: coalesce(EMPFB, '')
+  - name: QSSKZ
+    type: string
+    expr: coalesce(QSSKZ, '')
+  - name: ZINKZ
+    type: string
+    expr: coalesce(ZINKZ, '')
+  - name: XPYPR
+    type: string
+    expr: coalesce(XPYPR, '')
+  - name: KIDNO
+    type: string
+    expr: coalesce(KIDNO, '')
+  - name: CCBTC
+    type: string
+    expr: coalesce(CCBTC, '')
+  - name: PYCUR
+    type: string
+    expr: coalesce(PYCUR, '')
+  - name: BUPLA
+    type: string
+    expr: coalesce(BUPLA, '')
+  - name: SECCO
+    type: string
+    expr: coalesce(SECCO, '')
+  - name: CESSION_KZ
+    type: string
+    expr: coalesce(CESSION_KZ, '')
+  - name: KBLNR
+    type: string
+    expr: coalesce(KBLNR, '')
+  - name: GRANT_NBR
+    type: string
+    expr: coalesce(GRANT_NBR, '')
+  - name: GMVKZ
+    type: string
+    expr: coalesce(GMVKZ, '')
+  - name: SRTYPE
+    type: string
+    expr: coalesce(SRTYPE, '')
+  - name: LOTKZ
+    type: string
+    expr: coalesce(LOTKZ, '')
+  - name: FKBER
+    type: string
+    expr: coalesce(FKBER, '')
+  - name: INTRENO
+    type: string
+    expr: coalesce(INTRENO, '')
+  - name: PPRCT
+    type: string
+    expr: coalesce(PPRCT, '')
+  - name: BUZID
+    type: string
+    expr: coalesce(BUZID, '')
+  - name: HKTID
+    type: string
+    expr: coalesce(HKTID, '')
+  - name: BUDGET_PD
+    type: string
+    expr: coalesce(BUDGET_PD, '')
+  - name: PAYS_PROV
+    type: string
+    expr: coalesce(PAYS_PROV, '')
+  - name: PAYS_TRAN
+    type: string
+    expr: coalesce(PAYS_TRAN, '')
+  - name: MNDID
+    type: string
+    expr: coalesce(MNDID, '')
+  - name: KONTT
+    type: string
+    expr: coalesce(KONTT, '')
+  - name: KONTL
+    type: string
+    expr: coalesce(KONTL, '')
+  - name: VNAME
+    type: string
+    expr: coalesce(VNAME, '')
+  - name: EGRUP
+    type: string
+    expr: coalesce(EGRUP, '')
+  - name: BTYPE
+    type: string
+    expr: coalesce(BTYPE, '')
+  - name: PROPMANO
+    type: string
+    expr: coalesce(PROPMANO, '')
+  - name: BLDAT
+    type: string
+    expr: >-
+      date_format(to_timestamp(BLDAT), 'yyyyMMdd')

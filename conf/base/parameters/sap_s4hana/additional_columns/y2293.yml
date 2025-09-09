@@ -1,0 +1,10 @@
+y2293:
+  - name: CANALMC1
+    type: string
+    expr: coalesce(CANALMC1, '')
+  - name: CANALYALO
+    type: string
+    expr: coalesce(CANALYALO, '')
+  - name: KONDM
+    type: string
+    expr: coalesce(KONDM, '')

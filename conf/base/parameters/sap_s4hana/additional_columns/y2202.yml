@@ -1,0 +1,7 @@
+y2202:
+  - name: RETURNREASON
+    type: string
+    expr: coalesce(RETURNREASON, '')
+  - name: PROCESO
+    type: string
+    expr: coalesce(PROCESO, '')

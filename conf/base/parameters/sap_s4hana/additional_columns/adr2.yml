@@ -1,0 +1,25 @@
+adr2:
+  - name: 'PERSNUMBER'
+    type: string
+    expr: coalesce(PERSNUMBER, '')
+  - name: 'FLGDEFAULT'
+    type: string
+    expr: coalesce(FLGDEFAULT, '')
+  - name: 'FLG_NOUSE'
+    type: string
+    expr: coalesce(FLG_NOUSE, '')
+  - name: 'HOME_FLAG'
+    type: string
+    expr: coalesce(HOME_FLAG, '')
+  - name: 'TEL_EXTENS'
+    type: string
+    expr: coalesce(TEL_EXTENS, '')
+  - name: 'DFT_RECEIV'
+    type: string
+    expr: coalesce(DFT_RECEIV, '')
+  - name: 'VALID_FROM'
+    type: string
+    expr: coalesce(VALID_FROM, '')
+  - name: 'VALID_TO'
+    type: string
+    expr: coalesce(VALID_TO, '')

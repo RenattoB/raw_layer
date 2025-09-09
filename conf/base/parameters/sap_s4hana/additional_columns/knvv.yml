@@ -1,0 +1,130 @@
+knvv:
+  - name: BEGRU
+    type: string
+    expr: coalesce(BEGRU, '')
+  - name: LOEVM
+    type: string
+    expr: coalesce(LOEVM, '')
+  - name: VERSG
+    type: string
+    expr: coalesce(VERSG, '')
+  - name: AUFSD
+    type: string
+    expr: coalesce(AUFSD, '')
+  - name: INCO1
+    type: string
+    expr: coalesce(INCO1, '')
+  - name: INCO2
+    type: string
+    expr: coalesce(INCO2, '')
+  - name: LIFSD
+    type: string
+    expr: coalesce(LIFSD, '')
+  - name: AUTLF
+    type: string
+    expr: coalesce(AUTLF, '')
+  - name: KZTLF
+    type: string
+    expr: coalesce(KZTLF, '')
+  - name: KZAZU
+    type: string
+    expr: coalesce(KZAZU, '')
+  - name: CHSPL
+    type: string
+    expr: coalesce(CHSPL, '')
+  - name: EIKTO
+    type: string
+    expr: coalesce(EIKTO, '')
+  - name: FAKSD
+    type: string
+    expr: coalesce(FAKSD, '')
+  - name: MRNKZ
+    type: string
+    expr: coalesce(MRNKZ, '')
+  - name: PERFK
+    type: string
+    expr: coalesce(PERFK, '')
+  - name: PERRL
+    type: string
+    expr: coalesce(PERRL, '')
+  - name: KVAKZ
+    type: string
+    expr: coalesce(KVAKZ, '')
+  - name: KLABC
+    type: string
+    expr: coalesce(KLABC, '')
+  - name: VSORT
+    type: string
+    expr: coalesce(VSORT, '')
+  - name: KVGR1
+    type: string
+    expr: coalesce(KVGR1, '')
+  - name: KVGR3
+    type: string
+    expr: coalesce(KVGR3, '')
+  - name: BOKRE
+    type: string
+    expr: coalesce(BOKRE, '')
+  - name: KURST
+    type: string
+    expr: coalesce(KURST, '')
+  - name: PRFRE
+    type: string
+    expr: coalesce(PRFRE, '')
+  - name: PRAT1
+    type: string
+    expr: coalesce(PRAT1, '')
+  - name: PRAT2
+    type: string
+    expr: coalesce(PRAT2, '')
+  - name: PRAT3
+    type: string
+    expr: coalesce(PRAT3, '')
+  - name: PRAT4
+    type: string
+    expr: coalesce(PRAT4, '')
+  - name: PRAT5
+    type: string
+    expr: coalesce(PRAT5, '')
+  - name: PRAT6
+    type: string
+    expr: coalesce(PRAT6, '')
+  - name: PRAT7
+    type: string
+    expr: coalesce(PRAT7, '')
+  - name: PRAT8
+    type: string
+    expr: coalesce(PRAT8, '')
+  - name: PRAT9
+    type: string
+    expr: coalesce(PRAT9, '')
+  - name: PRATA
+    type: string
+    expr: coalesce(PRATA, '')
+  - name: KABSS
+    type: string
+    expr: coalesce(KABSS, '')
+  - name: KKBER
+    type: string
+    expr: coalesce(KKBER, '')
+  - name: CASSD
+    type: string
+    expr: coalesce(CASSD, '')
+  - name: RDOFF
+    type: string
+    expr: coalesce(RDOFF, '')
+  - name: AGREL
+    type: string
+    expr: coalesce(AGREL, '')
+  - name: MEGRU
+    type: string
+    expr: coalesce(MEGRU, '')
+  - name: UEBTK
+    type: string
+    expr: coalesce(UEBTK, '')
+  - name: PVKSM
+    type: string
+    expr: coalesce(PVKSM, '')
+  - name: BLIND
+    type: string
+    expr: coalesce(BLIND, '')

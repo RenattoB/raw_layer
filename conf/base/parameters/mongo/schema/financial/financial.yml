@@ -1,0 +1,199 @@
+credit_store_client:
+  - metadata: {}
+    name: _id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: _class
+    nullable: true
+    type: string
+  - metadata: {}
+    name: address
+    nullable: true
+    type: string
+  - metadata: {}
+    name: client_id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: client_uuid_credit
+    nullable: true
+    type: string
+  - metadata: {}
+    name: created_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: department
+    nullable: true
+    type: string
+  - metadata: {}
+    name: income_val
+    nullable: true
+    type: string
+  - metadata: {}
+    name: last_phone_number
+    nullable: true
+    type: string
+  - metadata: {}
+    name: municipality
+    nullable: true
+    type: string
+  - metadata: {}
+    name: params_message
+    nullable: true
+    type: string
+  - metadata: {}
+    name: pre_approved_amount
+    nullable: true
+    type: string
+  - metadata: {}
+    name: recover_date
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: request_response
+    nullable: true
+    type: string
+  - metadata: {}
+    name: route_id
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: template_id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: updated_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: business_name
+    nullable: true
+    type: string
+  - metadata: {}
+    name: country
+    nullable: true
+    type: string
+  - metadata: {}
+    name: error
+    nullable: true
+    type: string
+  - metadata: {}
+    name: latitude
+    nullable: true
+    type: double
+  - metadata: {}
+    name: sales_office_id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: user
+    nullable: true
+    type:
+      type: struct
+      fields:
+        - metadata: {}
+          name: date_birth
+          nullable: true
+          type: string
+        - metadata: {}
+          name: first_name
+          nullable: true
+          type: string
+        - metadata: {}
+          name: gender
+          nullable: true
+          type: string
+        - metadata: {}
+          name: last_name
+          nullable: true
+          type: string
+        - metadata: {}
+          name: marital_status
+          nullable: true
+          type: string
+        - metadata: {}
+          name: nationality
+          nullable: true
+          type: string
+        - metadata: {}
+          name: second_name
+          nullable: true
+          type: string
+        - metadata: {}
+          name: document
+          nullable: true
+          type:
+            type: struct
+            fields:
+              - metadata: {}
+                name: expiration
+                nullable: true
+                type: string
+              - metadata: {}
+                name: number
+                nullable: true
+                type: string
+              - metadata: {}
+                name: type
+                nullable: true
+                type: string
+        - metadata: {}
+          name: user_address
+          nullable: true
+          type:
+            type: struct
+            fields:
+              - metadata: {}
+                name: address
+                nullable: true
+                type: string
+              - metadata: {}
+                name: city
+                nullable: true
+                type: string
+              - metadata: {}
+                name: country
+                nullable: true
+                type: string
+              - metadata: {}
+                name: department
+                nullable: true
+                type: string
+  - metadata: {}
+    name: expenses_val
+    nullable: true
+    type: string
+  - metadata: {}
+    name: longitude
+    nullable: true
+    type: double
+  - metadata: {}
+    name: sales_office_name
+    nullable: true
+    type: string
+  - metadata: {}
+    name: message_send_date
+    nullable: true
+    type: string
+  - metadata: {}
+    name: stage_name
+    nullable: true
+    type: string
+  - metadata: {}
+    name: message_status
+    nullable: true
+    type: string
+  - metadata: {}
+    name: stars
+    nullable: true
+    type: string
+  - metadata: {}
+    name: visit_plan_frequency
+    nullable: true
+    type: string
+  - metadata: {}
+    name: sales_organization_id
+    nullable: true
+    type: string

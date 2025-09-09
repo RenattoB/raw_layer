@@ -1,0 +1,19 @@
+mkpf:
+  countries:
+    core:
+      sources:
+        sap_ecc:
+          enabled: true
+        sap_s4hana:
+          enabled: false
+  partition:
+    type: latest_by_cdc
+    params: # register params dict-like to expand at runtime
+      partition: BUDAT
+      drop_filter: True
+  databricks_job: 
+    sources:
+      sap_ecc: ETL_BRONZE_PROMOTION_SAP_ECC
+      sap_s4hana: ETL_BRONZE_PROMOTION_SAP_S4HANA
+    layers:
+      sap_integration: ETL_BRONZE_INTEGRATION_DIGITAL_PRODUCTS

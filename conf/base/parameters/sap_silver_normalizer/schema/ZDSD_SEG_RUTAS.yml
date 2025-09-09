@@ -1,0 +1,26 @@
+ZDSD_SEG_RUTAS:
+  cols:
+    - name: PAIS
+      type: string
+    - name: AGENCIA
+      type: string
+    - name: ROUTE
+      rename: ruta_id
+      type: string
+    - name: VPTYP
+      type: string
+    - name: COD_SEGMENTO
+      rename: segmento_ruta_cd
+      type: string
+    - name: TAG_SEGMENTO
+      type: string
+    - name: AENAM
+      type: string
+    - name: AEDAT
+      type: string
+    - name: EMPRESA
+      type: string
+    - name: SOURCE
+      type: string
+    - name: fuente_cd
+      type: string

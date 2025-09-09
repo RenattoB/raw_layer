@@ -1,0 +1,50 @@
+t001k:
+  cols:
+    - name: BWKEY
+      rename: centro_suministrador_id
+      type: string
+    - name: BUKRS
+      rename: sociedad_de_ventas_id
+      type: string
+    - name: BWMOD
+      type: string
+    - name: XBKNG
+      type: string
+    - name: MLBWA
+      type: string
+    - name: MLBWV
+      type: string
+    - name: XVKBW
+      type: string
+    - name: ERKLAERKOM
+      type: string
+    - name: UPROF
+      type: string
+    - name: WBPRO
+      type: string
+    - name: MLAST
+      type: string
+    - name: MLASV
+      type: string
+    - name: BDIFP
+      type: double
+    - name: XLBPD
+      type: string
+    - name: XEWRX
+      type: string
+    - name: X2FDO
+      type: string
+    - name: PRSFR
+      type: string
+    - name: MLCCS
+      type: string
+    - name: XEFRE
+      type: string
+    - name: EFREJ
+      type: string
+    - name: EMPRESA
+      type: string
+    - name: SOURCE
+      type: string
+    - name: fuente_cd
+      type: string

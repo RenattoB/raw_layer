@@ -1,0 +1,9 @@
+y1112:
+  - name: 'FEINI'
+    type: string
+    expr: >-
+      date_format(to_date(FEINI, 'yyyy-MM-dd'), 'yyyyMMdd')
+  - name: 'FEFIN'
+    type: string
+    expr: >-
+      date_format(to_date(FEFIN, 'yyyy-MM-dd'), 'yyyyMMdd')

@@ -1,0 +1,50 @@
+y0638:
+  - name: INACT
+    type: string
+    expr: coalesce(INACT, "")
+  - name: LANGU
+    type: string
+    expr: coalesce(LANGU, '')
+  - name: PIPO
+    type: string
+    expr: coalesce(PIPO, '')
+  - name: AUTOV
+    type: string
+    expr: coalesce(AUTOV, '')
+  - name: FACTE
+    type: string
+    expr: coalesce(FACTE, '')
+  - name: INTPIPO
+    type: string
+    expr: coalesce(INTPIPO, '')
+  - name: SALESFORCE
+    type: string
+    expr: coalesce(SALESFORCE, '')
+  - name: C4C
+    type: string
+    expr: coalesce(C4C, '')
+  - name: INTC4C
+    type: string
+    expr: coalesce(INTC4C, '')
+  - name: MC1
+    type: string
+    expr: coalesce(MC1, '')
+  - name: SETEO
+    type: string
+    expr: coalesce(SETEO, '')
+  - name: SETEOMC1
+    type: string
+    expr: coalesce(SETEOMC1, '')
+  - name: VISTEX
+    type: string
+    expr: coalesce(VISTEX, '')
+  - name: AUTOMAT
+    type: string
+    expr: coalesce(AUTOMAT, '')
+  - name: ACCYALO
+    type: string
+    expr: coalesce(ACCYALO, '')
+  - name: CAPULLOPV
+    type: string
+    expr: coalesce(CAPULLOPV, '')
+

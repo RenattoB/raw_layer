@@ -1,0 +1,16 @@
+znmvar_resventa:
+  - name: CET
+    type: string
+    expr: coalesce(CET, '')
+  - name: ESQUEMA
+    type: string
+    expr: coalesce(ESQUEMA, '')
+  - name: GRUPO_MAT
+    type: string
+    expr: coalesce(GRUPO_MAT, '')
+  - name: ESTADO
+    type: string
+    expr: coalesce(ESTADO, '')
+  - name: MONEDA
+    type: string
+    expr: coalesce(MONEDA, '')

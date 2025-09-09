@@ -1,0 +1,22 @@
+# ──────────────────────────────────────────────────────────────
+#  visit  ·  mongo_delivery  ·  sync DAILY
+# ──────────────────────────────────────────────────────────────
+db         : mongo_delivery
+collection : visit
+
+enabled    : true
+frequency  : daily
+
+schema_group : delivery
+schema_name  : visit
+
+datalake_table : mongo_sync_${env}.mongo_delivery.visit
+
+partition_cols : []  # Sin partición definida por ahora
+
+write_options:
+  mode                    : overwrite
+  overwriteSchema         : true
+  partitionOverwriteMode  : dynamic
+
+retention_days : 7

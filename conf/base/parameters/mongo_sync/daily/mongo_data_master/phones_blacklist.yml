@@ -1,0 +1,23 @@
+# ──────────────────────────────────────────────────────────────
+#  phones_blacklist  ·  mongo_data_master  ·  sync Daily
+# ──────────────────────────────────────────────────────────────
+db         : mongo_data_master
+collection : phones_blacklist
+
+enabled    : true
+frequency  : daily
+
+schema_group : data_master
+schema_name  : phones_blacklist
+
+datalake_table : mongo_sync_${env}.mongo_data_master.phones_blacklist
+
+partition_cols : [country]
+
+write_options:
+  mode              : overwrite
+  overwriteSchema   : true
+  mergeSchema       : true
+  partitionOverwriteMode: dynamic
+
+retention_days : 7

@@ -1,0 +1,227 @@
+data_enrollment:
+- metadata: {}
+  name: _id
+  nullable: true
+  type: string
+- metadata: {}
+  name: active
+  nullable: true
+  type: boolean
+- metadata: {}
+  name: address
+  nullable: true
+  type: string
+- metadata: {}
+  name: billing_address
+  nullable: true
+  type: string
+- metadata: {}
+  name: business_name
+  nullable: true
+  type: string
+- metadata: {}
+  name: channel
+  nullable: true
+  type: string
+- metadata: {}
+  name: client_id
+  nullable: true
+  type: string
+- metadata: {}
+  name: country
+  nullable: true
+  type: string
+- metadata: {}
+  name: created_at
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: is_automatic
+  nullable: true
+  type: boolean
+- metadata: {}
+  name: name
+  nullable: true
+  type: string
+- metadata: {}
+  name: nit
+  nullable: true
+  type: string
+- metadata: {}
+  name: number_phone
+  nullable: true
+  type: string
+- metadata: {}
+  name: slug
+  nullable: true
+  type: string
+- metadata: {}
+  name: time_zone
+  nullable: true
+  type: string
+- metadata: {}
+  name: updated_at
+  nullable: true
+  type: timestamp
+
+contact_phones:
+- metadata: {}
+  name: _id
+  nullable: true
+  type: string
+- metadata: {}
+  name: client_id
+  nullable: true
+  type: string
+- metadata: {}
+  name: country
+  nullable: true
+  type: string
+- metadata: {}
+  name: created_at
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: created_by
+  nullable: true
+  type: string
+- metadata: {}
+  name: favorite
+  nullable: true
+  type: boolean
+- metadata: {}
+  name: phone_number
+  nullable: true
+  type: string
+- metadata: {}
+  name: source
+  nullable: true
+  type: string
+- metadata: {}
+  name: type_number
+  nullable: true
+  type: string
+- metadata: {}
+  name: updated_at
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: updated_by
+  nullable: true
+  type: string
+
+phones_blacklist:
+- metadata: {}
+  name: _id
+  nullable: true
+  type: string
+- metadata: {}
+  name: blocked_at
+  nullable: true
+  type: string
+- metadata: {}
+  name: country
+  nullable: true
+  type: string
+- metadata: {}
+  name: created_at
+  nullable: true
+  type: timestamp
+- metadata: {}
+  name: is_active
+  nullable: true
+  type: boolean
+- metadata: {}
+  name: phone_number
+  nullable: true
+  type: string
+- metadata: {}
+  name: update_at
+  nullable: true
+  type: timestamp
+
+client_profiling:
+  - metadata: {}
+    name: _id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: characteristics
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        type: struct
+        fields:
+          - metadata: {}
+            name: number
+            nullable: true
+            type: integer
+          - metadata: {}
+            name: parameter
+            nullable: true
+            type: string
+          - metadata: {}
+            name: operatorname
+            nullable: true
+            type: string
+          - metadata: {}
+            name: operator
+            nullable: true
+            type: string
+          - metadata: {}
+            name: value
+            nullable: true
+            type:
+              containsNull: true
+              elementType: string
+              type: array
+          - metadata: {}
+            name: logicoperator
+            nullable: true
+            type: string
+      type: array
+  - metadata: {}
+    name: country
+    nullable: true
+    type: string
+  - metadata: {}
+    name: created_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: created_by
+    nullable: true
+    type: string
+  - metadata: {}
+    name: deleted_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: description
+    nullable: true
+    type: string
+  - metadata: {}
+    name: last_process
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: modified_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: modified_by
+    nullable: true
+    type: string
+  - metadata: {}
+    name: profile
+    nullable: true
+    type: string
+  - metadata: {}
+    name: status
+    nullable: true
+    type: string
+  - metadata: {}
+    name: total_clients
+    nullable: true
+    type: integer

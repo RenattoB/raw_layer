@@ -1,0 +1,166 @@
+t001:
+  cols:
+    - name: BUKRS
+      rename: sociedad_de_ventas_id
+      type: string
+    - name: BUTXT
+      type: string
+    - name: ORT01
+      type: string
+    - name: LAND1
+      rename: pais_cd
+      type: string
+    - name: WAERS
+      type: string
+    - name: SPRAS
+      type: string
+    - name: KTOPL
+      type: string
+    - name: WAABW
+      type: string
+    - name: PERIV
+      type: string
+    - name: KOKFI
+      type: string
+    - name: RCOMP
+      type: string
+    - name: ADRNR
+      type: string
+    - name: STCEG
+      type: string
+    - name: FIKRS
+      type: string
+    - name: XFMCO
+      type: string
+    - name: XFMCB
+      type: string
+    - name: XFMCA
+      type: string
+    - name: TXJCD
+      type: string
+    - name: FMHRDATE
+      type: string
+    - name: BUVAR
+      type: string
+    - name: FDBUK
+      type: string
+    - name: XFDIS
+      type: string
+    - name: XVALV
+      type: string
+    - name: XSKFN
+      type: string
+    - name: KKBER
+      type: string
+    - name: XMWSN
+      type: string
+    - name: MREGL
+      type: string
+    - name: XGSBE
+      type: string
+    - name: XGJRV
+      type: string
+    - name: XKDFT
+      type: string
+    - name: XPROD
+      type: string
+    - name: XEINK
+      type: string
+    - name: XJVAA
+      type: string
+    - name: XVVWA
+      type: string
+    - name: XSLTA
+      type: string
+    - name: XFDMM
+      type: string
+    - name: XFDSD
+      type: string
+    - name: XEXTB
+      type: string
+    - name: EBUKR
+      type: string
+    - name: KTOP2
+      type: string
+    - name: UMKRS
+      type: string
+    - name: BUKRS_GLOB
+      type: string
+    - name: FSTVA
+      type: string
+    - name: OPVAR
+      type: string
+    - name: XCOVR
+      type: string
+    - name: TXKRS
+      type: string
+    - name: WFVAR
+      type: string
+    - name: XBBBF
+      type: string
+    - name: XBBBE
+      type: string
+    - name: XBBBA
+      type: string
+    - name: XBBKO
+      type: string
+    - name: XSTDT
+      type: string
+    - name: MWSKV
+      type: string
+    - name: MWSKA
+      type: string
+    - name: IMPDA
+      type: string
+    - name: XNEGP
+      type: string
+    - name: XKKBI
+      type: string
+    - name: WT_NEWWT
+      type: string
+    - name: PP_PDATE
+      type: string
+    - name: INFMT
+      type: string
+    - name: FSTVARE
+      type: string
+    - name: KOPIM
+      type: string
+    - name: DKWEG
+      type: string
+    - name: OFFSACCT
+      type: string
+    - name: BAPOVAR
+      type: string
+    - name: XCOS
+      type: string
+    - name: XCESSION
+      type: string
+    - name: XSPLT
+      type: string
+    - name: SURCCM
+      type: string
+    - name: DTPROV
+      type: string
+    - name: DTAMTC
+      type: string
+    - name: DTTAXC
+      type: string
+    - name: DTTDSP
+      type: string
+    - name: DTAXR
+      type: string
+    - name: XVATDATE
+      type: string
+    - name: PST_PER_VAR
+      type: string
+    - name: XBBSC
+      type: string
+    - name: FM_DERIVE_ACC
+      type: string
+    - name: EMPRESA
+      type: string
+    - name: SOURCE
+      type: string
+    - name: fuente_cd
+      type: string

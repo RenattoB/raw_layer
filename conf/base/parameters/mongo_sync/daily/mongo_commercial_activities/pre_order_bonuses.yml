@@ -1,0 +1,33 @@
+# ─────────────────────────────────────────────────────────
+#  Mongo → Delta sync config  ·  pre_order_bonuses
+# ─────────────────────────────────────────────────────────
+db         : mongo_commercial_activities
+collection : pre_order_bonuses
+
+enabled    : true
+frequency  : daily
+
+# ── esquema (en conf.base.parameters.mongo.schema) ───────
+schema_group : commercial_activities
+schema_name  : pre_order_bonuses
+
+# ── tabla Delta destino ──────────────────────────────────
+datalake_table : mongo_sync_${env}.mongo_commercial_activities.pre_order_bonuses
+
+# ── particionado (none) ─────────────────────────────────
+partition_cols : [country]
+
+merge_keys : [messageUniqueID, messageUniquePrincipal, purchaseDate]
+
+# ── opciones de escritura ───────────────────────────────
+write_options:
+  mode              : append
+  mergeSchema       : true
+  partitionOverwriteMode: dynamic
+
+retention_days : 30
+
+pipeline:
+  - "$match":
+      purchaseDate:
+        "$gte": "2025-08-10"  

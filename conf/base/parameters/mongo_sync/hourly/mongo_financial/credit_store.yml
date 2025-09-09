@@ -1,0 +1,18 @@
+db         : mongo_financial
+collection : credit_store
+
+enabled    : true
+frequency  : hourly
+
+schema_group : fintech
+schema_name  : credit_store
+
+datalake_table : mongo_sync_${env}.mongo_financial.credit_store
+
+partition_cols : []
+
+write_options:
+  mode           : overwrite
+  overwriteSchema: true
+
+retention_days : 7

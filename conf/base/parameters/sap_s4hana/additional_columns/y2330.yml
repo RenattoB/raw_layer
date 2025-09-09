@@ -1,0 +1,34 @@
+y2330:
+  - name: FECHADATA
+    type: string
+    expr: date_format(to_date(FECHA, 'yyyy-MM-dd'), 'yyyyMMdd')
+  - name: FAMILIA
+    type: string
+    expr: coalesce(FAMILIA, '')
+  - name: CLASIFICAC
+    type: string
+    expr: coalesce(CLASIFICAC, '')
+  - name: CODBAR
+    type: string
+    expr: coalesce(CODBAR, '')
+  - name: COD201
+    type: string
+    expr: coalesce(COD201, '')
+  - name: COD202
+    type: string
+    expr: coalesce(COD202, '')
+  - name: COD203
+    type: string
+    expr: coalesce(COD203, '')
+  - name: UNNEGOCIO
+    type: string
+    expr: coalesce(UNNEGOCIO, '')
+  - name: AUXLOTE
+    type: string
+    expr: coalesce(AUXLOTE, '')
+  - name: COLFILTRO
+    type: string
+    expr: coalesce(COLFILTRO, '')
+  - name: KONDM
+    type: string
+    expr: coalesce(KONDM, '')

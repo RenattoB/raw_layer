@@ -1,0 +1,10 @@
+y2362_historic:
+  - name: STATUS
+    type: string
+    expr: coalesce(STATUS, '')
+  - name: VBELNVF
+    type: string
+    expr: coalesce(VBELNVF, '')
+  - name: ZTERM
+    type: string
+    expr: coalesce(ZTERM, '')

@@ -1,0 +1,33 @@
+y2314:
+  - metadata: {}
+    name: VKORG
+    nullable: true
+    type: string
+  - metadata: {}
+    name: VKBUR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: MATNR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: AUART
+    nullable: true
+    type: string
+  - metadata: {}
+    name: UMREZ
+    nullable: true
+    type: 'decimal(38,18)'
+  - metadata: {}
+    name: MEINH
+    nullable: true
+    type: string
+  - metadata: {}
+    name: UMREZC
+    nullable: true
+    type: 'decimal(5,0)'
+  - metadata: {}
+    name: UMREN
+    nullable: true
+    type: 'decimal(5,0)'

@@ -1,0 +1,23 @@
+# ──────────────────────────────────────────────────────────────
+#  client_profiling  ·  mongo_data_master  ·  sync HOURLY
+# ──────────────────────────────────────────────────────────────
+db         : mongo_backoffice       # conf.mongo_dm.db
+collection : battles
+
+enabled    : true
+frequency  : daily
+
+schema_group : backoffice                 # carpeta de schemas
+schema_name  : battles
+
+datalake_table : mongo_sync_${env}.mongo_backoffice.battles
+
+partition_cols : [country]                   # sin partición
+
+write_options:
+  mode              : overwrite
+  overwriteSchema   : true
+  mergeSchema       : true
+  partitionOverwriteMode: dynamic
+
+retention_days : 7

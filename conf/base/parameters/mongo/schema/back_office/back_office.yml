@@ -1,0 +1,508 @@
+surveys:
+  - metadata: {}
+    name: _id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: _class
+    nullable: true
+    type: string
+  - metadata: {}
+    name: code_app
+    nullable: true
+    type: string
+  - metadata: {}
+    name: collector_id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: created_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: description
+    nullable: true
+    type: string
+  - metadata: {}
+    name: enabled
+    nullable: true
+    type: boolean
+  - metadata: {}
+    name: event_type
+    nullable: true
+    type: string
+  - metadata: {}
+    name: folder_id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: is_deleted
+    nullable: true
+    type: boolean
+  - metadata: {}
+    name: name
+    nullable: true
+    type: string
+  - metadata: {}
+    name: pages
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        type: struct
+        fields:
+          - metadata: {}
+            name: _id
+            nullable: true
+            type: string
+          - metadata: {}
+            name: name
+            nullable: true
+            type: string
+          - metadata: {}
+            name: questions
+            nullable: true
+            type:
+              containsNull: true
+              elementType:
+                type: struct
+                fields:
+                  - metadata: {}
+                    name: _id
+                    nullable: true
+                    type: string
+                  - metadata: {}
+                    name: name
+                    nullable: true
+                    type: string
+                  - metadata: {}
+                    name: type
+                    nullable: true
+                    type: string
+                  - metadata: {}
+                    name: answers
+                    nullable: true
+                    type:
+                      type: struct
+                      fields:
+                        - metadata: {}
+                          name: choices
+                          nullable: true
+                          type:
+                            containsNull: true
+                            elementType: string
+                            type: array
+                        - metadata: {}
+                          name: required
+                          nullable: true
+                          type: boolean
+              type: array
+      type: array
+  - metadata: {}
+    name: state
+    nullable: true
+    type: string
+  - metadata: {}
+    name: survey_date
+    nullable: true
+    type: string
+  - metadata: {}
+    name: survey_id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: survey_type
+    nullable: true
+    type: string
+  - metadata: {}
+    name: updated_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: url
+    nullable: true
+    type: string
+
+atomic_task:
+  - metadata: {}
+    name: _id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: country
+    nullable: true
+    type: string
+  - metadata: {}
+    name: created_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: description
+    nullable: true
+    type: string
+  - metadata: {}
+    name: expiration_date
+    nullable: true
+    type: string
+  - metadata: {}
+    name: mandatory_task
+    nullable: true
+    type: boolean
+  - metadata: {}
+    name: name_file_group_clients
+    nullable: true
+    type: string
+  - metadata: {}
+    name: type_asignation
+    nullable: true
+    type: string
+  - metadata: {}
+    name: start_date
+    nullable: true
+    type: string
+  - metadata: {}
+    name: name_profile
+    nullable: true
+    type: string
+  - metadata: {}
+    name: date_profile
+    nullable: true
+    type: string
+  - metadata: {}
+    name: limit_clients
+    nullable: true
+    type: string
+  - metadata: {}
+    name: offices
+    nullable: true
+    type:
+      containsNull: true
+      elementType: string
+      type: array
+  - metadata: {}
+    name: steps
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        fields:
+        - metadata: {}
+          name: description
+          nullable: true
+          type: string
+        - metadata: {}
+          name: step_type
+          nullable: true
+          type: string
+        - metadata: {}
+          name: stepType
+          nullable: true
+          type: string
+        - metadata: {}
+          name: position
+          nullable: true
+          type: integer
+        - metadata: {}
+          name: mandatory
+          nullable: true
+          type: string
+        type: struct
+      type: array
+  - metadata: {}
+    name: task_type
+    nullable: true
+    type: string
+  - metadata: {}
+    name: title
+    nullable: true
+    type: string
+  - metadata: {}
+    name: updated_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: url_file_clients
+    nullable: true
+    type: string
+  - metadata: {}
+    name: url_link
+    nullable: true
+    type: string
+  - metadata: {}
+    name: user_created
+    nullable: true
+    type: string
+  - metadata: {}
+    name: skus
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        fields:
+        - metadata: {}
+          name: id
+          nullable: true
+          type: string
+        - metadata: {}
+          name: title
+          nullable: true
+          type: string
+        - metadata: {}
+          name: minimum_boxes
+          nullable: true
+          type: float
+        type: struct
+      type: array
+  - metadata: {}
+    name: survey
+    nullable: true
+    type:
+      fields:
+      - metadata: {}
+        name: app_code_survey
+        nullable: true
+        type: string
+      - metadata: {}
+        name: name_survey
+        nullable: true
+        type: string
+      - metadata: {}
+        name: survey_id
+        nullable: true
+        type: string
+      - metadata: {}
+        name: url_survey
+        nullable: true
+        type: string
+      type: struct
+  - metadata: {}
+    name: attachment_file_url
+    nullable: true
+    type: string
+  - metadata: {}
+    name: target
+    nullable: true
+    type:
+      containsNull: true
+      elementType: string
+      type: array
+
+battles:
+  - metadata: {}
+    name: _id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: battle
+    nullable: true
+    type: string
+  - metadata: {}
+    name: channels
+    nullable: true
+    type:
+      containsNull: true
+      elementType: string
+      type: array
+  - metadata: {}
+    name: country
+    nullable: true
+    type: string
+  - metadata: {}
+    name: prioritized
+    nullable: true
+    type: boolean
+  - metadata: {}
+    name: products
+    nullable: true
+    type:
+      type: struct
+      fields:
+        - metadata: {}
+          name: necessity
+          nullable: true
+          type: integer
+        - metadata: {}
+          name: details
+          nullable: true
+          type:
+            containsNull: true
+            elementType: string
+            type: array
+  - metadata: {}
+    name: regions
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        type: struct
+        fields:
+          - metadata: {}
+            name: region_id
+            nullable: true
+            type: string
+          - metadata: {}
+            name: region_name
+            nullable: true
+            type: string
+      type: array
+  - metadata: {}
+    name: created_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: created_by
+    nullable: true
+    type: string
+  - metadata: {}
+    name: updated_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: updated_by
+    nullable: true
+    type: string
+  - metadata: {}
+    name: correlative
+    nullable: true
+    type: integer
+  - metadata: {}
+    name: profiling
+    nullable: true
+    type:
+      type: struct
+      fields:
+        - metadata: {}
+          name: id
+          nullable: true
+          type: string
+        - metadata: {}
+          name: country
+          nullable: true
+          type: string
+        - metadata: {}
+          name: profile
+          nullable: true
+          type: string
+        - metadata: {}
+          name: description
+          nullable: true
+          type: string
+        - metadata: {}
+          name: total_clients
+          nullable: true
+          type: integer
+  - metadata: {}
+    name: offices
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        type: struct
+        fields:
+          - metadata: {}
+            name: salesname
+            nullable: true
+            type: string
+          - metadata: {}
+            name: salesoffice
+            nullable: true
+            type: string
+          - metadata: {}
+            name: country
+            nullable: true
+            type: string
+      type: array
+  - metadata: {}
+    name: type
+    nullable: true
+    type: string
+  - metadata: {}
+    name: url_file_clients
+    nullable: true
+    type: string
+
+client_profiling:
+  - metadata: {}
+    name: _id
+    nullable: true
+    type: string
+  - metadata: {}
+    name: characteristics
+    nullable: true
+    type:
+      containsNull: true
+      elementType:
+        type: struct
+        fields:
+          - metadata: {}
+            name: number
+            nullable: true
+            type: integer
+          - metadata: {}
+            name: parameter
+            nullable: true
+            type: string
+          - metadata: {}
+            name: operatorname
+            nullable: true
+            type: string
+          - metadata: {}
+            name: operator
+            nullable: true
+            type: string
+          - metadata: {}
+            name: value
+            nullable: true
+            type:
+              containsNull: true
+              elementType: string
+              type: array
+          - metadata: {}
+            name: logicoperator
+            nullable: true
+            type: string
+      type: array
+  - metadata: {}
+    name: country
+    nullable: true
+    type: string
+  - metadata: {}
+    name: created_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: created_by
+    nullable: true
+    type: string
+  - metadata: {}
+    name: deleted_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: description
+    nullable: true
+    type: string
+  - metadata: {}
+    name: last_process
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: modified_at
+    nullable: true
+    type: timestamp
+  - metadata: {}
+    name: modified_by
+    nullable: true
+    type: string
+  - metadata: {}
+    name: profile
+    nullable: true
+    type: string
+  - metadata: {}
+    name: status
+    nullable: true
+    type: string
+  - metadata: {}
+    name: total_clients
+    nullable: true
+    type: integer

@@ -1,0 +1,9 @@
+knvl:
+  - name: 'DATAB'
+    type: string
+    expr: >-
+      date_format(to_date(datab, 'yyyy-MM-dd'), 'yyyyMMdd')
+  - name: 'DATBI'
+    type: string
+    expr: >-
+      date_format(to_date(datbi, 'yyyy-MM-dd'), 'yyyyMMdd')

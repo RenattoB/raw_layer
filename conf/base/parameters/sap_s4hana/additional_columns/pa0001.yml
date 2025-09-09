@@ -1,0 +1,13 @@
+pa0001:
+  - name: ENDDA
+    type: string
+    expr: >-
+      date_format(to_timestamp(ENDDA), 'yyyyMMdd')
+  - name: BEGDA
+    type: string
+    expr: >-
+      date_format(to_timestamp(BEGDA), 'yyyyMMdd')
+  - name: AEDTM
+    type: string
+    expr: >-
+      date_format(to_timestamp(AEDTM), 'yyyyMMdd')

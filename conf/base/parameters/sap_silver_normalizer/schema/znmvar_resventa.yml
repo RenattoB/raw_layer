@@ -1,0 +1,118 @@
+znmvar_resventa:
+  cols:
+    - name: MES      
+      type: string
+      rename: mes_cd
+    - name: ANIO      
+      type: string
+      rename: anio_cd
+    - name: SALA_VENTAS      
+      type: string
+      rename: oficina_de_ventas_id
+    - name: CET      
+      type: string
+      rename: ruta_supervisor_id
+    - name: RUTA      
+      type: string
+      rename: ruta_id
+    - name: CATEGORIA
+      type: string
+      rename: categoria_cd
+    - name: SUB_CATEGORIA      
+      type: string
+      rename: sub_categoria_cd
+    - name: ESQUEMA
+      type: string
+    - name: GRUPO_MAT
+      type: string
+    - name: CANT_OBJETIVO      
+      type: double
+      rename: objetivo_val
+    - name: CANT_REAL
+      type: double
+      rename: tendencia_val
+    - name: PORC_EXITO      
+      type: double
+      rename: porcentaje_exito_val
+    - name: PORC_COBRO      
+      type: double
+      rename: porcentaje_cobro_val
+    - name: PORC_E_MESA
+      type: double
+    - name: PORC_MESA      
+      type: double
+      rename: porcentaje_mesa_val
+    - name: PORC_E_SALA
+      type: double
+    - name: PORC_SALA      
+      type: double
+      rename: porcentaje_sala_val
+    - name: ESTATUS
+      type: string
+    - name: PORC_CATEGO
+      type: double
+    - name: PORC_SUBCAT
+      type: double
+    - name: PORC_GRPXMAT
+      type: double
+    - name: SAL_ESCALA      
+      type: double
+      rename: salario_escala
+    - name: SAL_BASE      
+      type: double
+      rename: salario_base
+    - name: SAL_VARIABLE
+      type: double
+    - name: VAL_VOLUMEN
+      type: double
+    - name: VAL_TU
+      type: double
+    - name: VAL_RECLAPP
+      type: double
+    - name: VAL_DOMINIO
+      type: double
+    - name: VAL_GPS
+      type: double
+    - name: VAL_LEF
+      type: double
+    - name: SAL_CAT_PLAN
+      type: double
+    - name: SAL_SUB_PLAN
+      type: double
+    - name: SAL_CAT_REAL      
+      type: double
+      rename: salario_categoria_val
+    - name: SAL_SUB_REAL      
+      type: double
+      rename: cobro_val
+    - name: TURBO_MESA_REAL      
+      type: double
+      rename: turbo_mesa_val
+    - name: TURBO_SALA_REAL      
+      type: double
+      rename: turbo_sala_val
+    - name: REAL_TU
+      type: double
+    - name: REAL_RECLAPP
+      type: double
+    - name: EMPLEADO          
+      type: bigint
+      rename: personal_id
+    - name: ESTADO
+      type: string
+    - name: FEC_CRE
+      type: string
+    - name: HOR_CRE
+      type: string
+    - name: USUARIO
+      type: string
+    - name: CANT_REAL2      
+      type: double
+      rename: real_val
+    - name: MONEDA
+      type: string
+    - name: fuente_cd
+      type: string
+#  config:
+#    partition_cols : [fecha_ingesta_dt]
+

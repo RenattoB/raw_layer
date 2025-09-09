@@ -1,0 +1,67 @@
+marm:
+  cols:
+    - name: MATNR
+      rename: material_id
+      type: string
+    - name: MEINH
+      rename: unidad_alternativa_cd
+      type: string
+    - name: UMREZ
+      rename: cantidad_unidades_val
+      type: double
+    - name: UMREN
+      type: double
+    - name: EANNR
+      type: string
+    - name: EAN11
+      type: string
+    - name: NUMTP
+      type: string
+    - name: LAENG
+      type: double
+    - name: BREIT
+      type: double
+    - name: HOEHE
+      type: double
+    - name: MEABM
+      type: string
+    - name: VOLUM
+      type: double
+    - name: VOLEH
+      type: string
+    - name: BRGEW
+      type: double
+    - name: GEWEI
+      type: string
+    - name: MESUB
+      type: string
+    - name: ATINN
+      type: string
+    - name: MESRT
+      type: string
+    - name: XFHDW
+      type: string
+    - name: XBEWW
+      type: string
+    - name: KZWSO
+      type: string
+    - name: MSEHI
+      type: string
+    - name: BFLME_MARM
+      type: string
+    - name: GTIN_VARIANT
+      type: string
+    - name: NEST_FTR
+      type: double
+    - name: MAX_STACK
+      type: string
+    - name: CAPAUSE
+      type: double
+    - name: TY2TQ
+      type: string
+    - name: EMPRESA
+      type: string
+    - name: SOURCE
+      type: string
+    - name: fuente_cd
+      type: string

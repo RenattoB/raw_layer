@@ -1,0 +1,13 @@
+makt:
+  - name: 'MATNR'
+    type: string
+    expr: coalesce(MATNR, '')
+  - name: 'SPRAS'
+    type: string
+    expr: coalesce(SPRAS, '')
+  - name: 'MAKTX'
+    type: string
+    expr: coalesce(MAKTX, '')
+  - name: 'MAKTG'
+    type: string
+    expr: coalesce(MAKTG, '')

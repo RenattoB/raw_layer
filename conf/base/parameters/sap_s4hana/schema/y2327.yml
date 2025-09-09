@@ -1,0 +1,45 @@
+y2327:
+  - metadata: {}
+    name: IDPROCESO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: POSNR
+    nullable: true
+    type: string
+  - metadata: {}
+    name: FECHADATA
+    nullable: true
+    type: string
+  - metadata: {}
+    name: CODIGO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DESCRIPCIO
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DESCUENTO
+    nullable: true
+    type: 'decimal(38,18)'
+  - metadata: {}
+    name: RECARGO
+    nullable: true
+    type: 'decimal(38,18)'
+  - metadata: {}
+    name: MONEDA
+    nullable: true
+    type: string
+  - metadata: {}
+    name: DISPITEM
+    nullable: true
+    type: string
+  - metadata: {}
+    name: PAIS
+    nullable: true
+    type: string
+  - metadata: {}
+    name: RUTAVENTA
+    nullable: true
+    type: string
